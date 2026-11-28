@@ -319,8 +319,9 @@ function chapters() {
     return `<article class="chapter" id="ch-${esc(c.id)}"><div>
       <p class="ch-when">${esc(c.when)}</p><p class="ch-label">${esc(c.label)}</p><h3 class="ch-title">${esc(c.title)}</h3>
       <div class="ch-text">${paras(c.text)}</div>
+      ${c.words?.length ? `<div class="ch-words"><p class="ch-words-k">In his own words</p>${c.words.map(w => `<p>\u201C${esc(w)}\u201D</p>`).join('')}</div>` : ''}
       ${c.quote ? `<blockquote class="ch-quote">${esc(c.quote)}<cite>${esc(c.quoteBy)}</cite></blockquote>` : ''}
-      ${c.sources?.length ? `<p class="ch-src">Told from the messages of ${esc(list(c.sources))}.</p>` : ''}
+      ${c.told ? `<p class="ch-src">${esc(c.told)}</p>` : c.sources?.length ? `<p class="ch-src">Told from the messages of ${esc(list(c.sources))}.</p>` : ''}
       </div><div class="ch-photos">${photos}</div></article>`;
   }).join(''));
   if (G) {
