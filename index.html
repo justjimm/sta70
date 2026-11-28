@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STA at 70</title>
+<meta name="description" content="Celebrating 70 years of grace: Rev. Samuel Taiwo Adewole. Thanksgiving and reception on Thursday 3 December 2026 in Agege, Lagos. Read the tributes, watch live and leave a message.">
+<meta name="theme-color" content="#2a0e4a">
+<!-- Link previews (WhatsApp, Facebook). Change og:image and og:url to the full web address once the domain is live. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rev. Samuel Taiwo Adewole at 70">
+<meta property="og:description" content="Seventy years of grace. Read the tributes, watch the celebration live on 3 December and add your own message.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">STA<span>@70</span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#the-day">The day</a>
+    <a href="#watch" id="navWatch">Watch live</a>
+    <a href="#reasons">Tributes</a>
+    <a href="#write">Leave a message</a>
+    <a href="#story">His story</a>
+    <a href="#videos">Videos</a>
+    <a href="#moments">Photos</a>
+  </nav>
+</header>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<main>
+<section class="hero" id="top">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="sparks" id="sparks" aria-hidden="true"></div>
+  <div class="notes" id="notes"></div>
+  <div class="hero-in">
+    <figure class="portrait" id="portrait" hidden><img alt="Rev. Samuel Taiwo Adewole"></figure>
+    <div class="hero-txt">
+    <p class="script s1">Celebrating</p>
+    <svg class="seventy" id="seventy" viewBox="0 0 460 300" role="img" aria-label="70">
+      <defs>
+        <linearGradient id="foil" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="460" y2="120" spreadMethod="reflect">
+          <stop offset="0" stop-color="#a87a24"/><stop offset=".2" stop-color="#f7df98"/><stop offset=".38" stop-color="#cf9f3c"/>
+          <stop offset=".5" stop-color="#fff3cc"/><stop offset=".64" stop-color="#b8862b"/><stop offset=".82" stop-color="#f0d27f"/><stop offset="1" stop-color="#a87a24"/>
+          <animateTransform id="foilAnim" attributeName="gradientTransform" type="translate" values="-160 0;160 0;-160 0" dur="9s" repeatCount="indefinite"/>
+        </linearGradient>
+      </defs>
+      <text id="seventyText" x="230" y="262" text-anchor="middle" fill="url(#foil)" font-family="Montserrat, Arial Black, Arial, sans-serif" font-weight="800" font-size="330" letter-spacing="-16">70</text>
+    </svg>
+    <p class="script s2">years of grace</p>
+    <h1 class="name">Rev. Samuel Taiwo Adewole</h1>
+    <p class="when">Thursday 3 December 2026 <span>Agege, Lagos</span></p>
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="cta">
+      <a class="btn gold" href="#watch" id="heroWatch">Watch live</a>
+      <a class="btn ghost" href="#write">Leave a message</a>
+    </div>
+    </div>
+  </div>
+  <div class="strip" id="strip"><div class="strip-track" id="stripTrack"></div></div>
+</section>
+
+<section class="band paper" id="the-day">
+  <div class="wrap day-grid">
+    <div>
+      <div class="head reveal">
+        <p class="kick">The day</p>
+        <h2>Thursday 3 December 2026</h2>
+        <p class="lede">Join us. If you cannot be there, join us virtually.</p>
+      </div>
+      <ol class="schedule reveal">
+        <li>
+          <time datetime="2026-12-03T10:00:00+01:00">10:00 am</time>
+          <div>
+            <h3>Thanksgiving service</h3>
+            <p>Abundant Life Gospel Church, 69 Iju Road, Agege, Lagos</p>
+            <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Abundant+Life+Gospel+Church+69+Iju+Road+Agege+Lagos">Directions</a>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-03T12:00:00+01:00">12 noon</time>
+          <div>
+            <h3>Reception</h3>
+            <p>Ronnie Dee Event Center, next to the church</p>
+            <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ronnie+Dee+Event+Center+Iju+Road+Agege+Lagos">Directions</a>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <aside class="side reveal">
+      <h3>Colours of the day</h3>
+      <div class="swatches"><span class="sw purple"></span><span>Purple</span><span class="sw gold"></span><span>Gold</span></div>
+      <h3>RSVP</h3>
+      <ul class="rsvp" id="rsvp"></ul>
+      <button class="btn line" id="ics" type="button">Add to my calendar</button>
+    </aside>
+  </div>
+</section>
+
+<section class="band plum" id="watch">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kick">Watch live</p>
+      <h2>Join us from wherever you are</h2>
+      <p class="lede">Both services stream on YouTube from 10:00 am Lagos time. The players below go live on the day, and the recordings stay here afterwards.</p>
+    </div>
+    <div class="streams" id="streams"></div>
+  </div>
+</section>
+
+<section class="band paper" id="reasons">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kick">Tributes</p>
+      <h2><span class="big70">70</span> reasons why we love you</h2>
+      <p class="lede"><strong id="msgCount">0</strong> messages so far from family, church, classmates, colleagues and friends, and more arriving every day.</p>
+    </div>
+    <div class="traits" id="traits"></div>
+    <div class="tools">
+      <div class="chips" id="chips" role="group" aria-label="Filter messages"></div>
+      <label class="search"><span class="vh">Find a message</span><input id="q" type="search" placeholder="Find a name or a word" autocomplete="off"></label>
+    </div>
+    <div class="wall" id="wall"></div>
+    <p class="none" id="none" hidden>No messages match that search.</p>
+    <div class="more"><button class="btn line" id="more" type="button">Show more messages</button></div>
+  </div>
+</section>
+
+<section class="band plum" id="write">
+  <div class="wrap write-grid">
+    <div class="head reveal">
+      <p class="kick">Add your reason</p>
+      <h2>Leave a message for him</h2>
+      <p class="lede">A memory, a word of thanks or a prayer. Your message goes up on the tributes wall straight away.</p>
+    </div>
+    <form class="form reveal" id="form" novalidate>
+      <label>Your name
+        <input id="fName" name="name" required maxlength="80" autocomplete="name" placeholder="e.g. Deaconess Funke Ade">
+      </label>
+      <label>How do you know him?
+        <select id="fRel" name="relation">
+          <option value="family">Family</option>
+          <option value="church">Church family</option>
+          <option value="school">Christ's School</option>
+          <option value="work">Work and business</option>
+          <option value="friends" selected>Friend or well-wisher</option>
+        </select>
+      </label>
+      <label>Your message
+        <textarea id="fMsg" name="message" required maxlength="4000" placeholder="Write as much or as little as you like"></textarea>
+      </label>
+      <button class="btn gold" type="submit" id="fBtn">Add my message</button>
+      <p class="status" id="fStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band paper" id="story">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kick">His story</p>
+      <h2>Seventy years, in chapters</h2>
+      <p class="lede">Short stories from his life, told by the people who were there. More chapters will be added as the family gathers them.</p>
+    </div>
+    <div class="timeline" id="timeline"><div class="tl-line"><div class="tl-fill"></div></div></div>
+  </div>
+</section>
+
+<section class="band plum" id="videos">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kick">Videos</p>
+      <h2>Video messages</h2>
+      <p class="lede">Short videos from family and friends for "70 Reasons Why We Love You".</p>
+    </div>
+    <div class="videos" id="vids"></div>
+  </div>
+</section>
+
+<section class="band paper" id="moments">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kick">Photos</p>
+      <h2>Moments through the years</h2>
+      <p class="lede">From the old family albums to the present day.</p>
+    </div>
+    <div class="chips" id="pchips" role="group" aria-label="Filter photos"></div>
+    <div class="photos" id="photos"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p class="mono">STA<span>@70</span></p>
+  <p class="script">With love, from his family</p>
+  <p>Thursday 3 December 2026, Abundant Life Gospel Church, Agege, Lagos</p>
+  <div class="share">
+    <a class="btn gold" id="shareWa" target="_blank" rel="noopener" href="#">Share on WhatsApp</a>
+    <button class="btn ghost" id="copyLink" type="button">Copy link</button>
+  </div>
+</footer>
+
+<dialog id="reader" aria-labelledby="rTitle">
+  <button class="x" id="rClose" type="button" aria-label="Close">&times;</button>
+  <div class="r-in" id="rIn">
+    <p class="r-no" id="rNo"></p>
+    <h2 class="r-title" id="rTitle"></h2>
+    <div class="r-body" id="rBody"></div>
+    <p class="r-who" id="rWho"></p>
+    <p class="r-rel" id="rRel"></p>
+  </div>
+  <div class="r-nav">
+    <button class="btn line" id="rPrev" type="button">Previous</button>
+    <a class="btn gold" id="rShare" target="_blank" rel="noopener" href="#">Share</a>
+    <button class="btn line" id="rNext" type="button">Next</button>
+  </div>
+</dialog>
+
+<dialog id="lb" class="lb" aria-label="Photo">
+  <button class="x" id="lbX" type="button" aria-label="Close">&times;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <div class="lb-nav"><button class="btn ghost" id="lbPrev" type="button">Previous</button><span id="lbN"></span><button class="btn ghost" id="lbNext" type="button">Next</button></div>
+</dialog>
+
+<aside class="whisper" id="whisper" aria-label="From the tributes">
+  <button class="w-body" id="wBody" type="button"></button>
+  <button class="w-x" id="wX" type="button" aria-label="Stop showing these">&times;</button>
+</aside>
+
+<script src="config.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

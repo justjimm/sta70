@@ -1,0 +1,412 @@
+[
+ {
+  "id": "o-naming",
+  "src": "assets/photos/o-naming.jpg",
+  "thumb": "assets/photos/o-naming-s.jpg",
+  "era": "older",
+  "chapter": "home",
+  "caption": "At the naming ceremony of their first child, with Mummy already back in heels.",
+  "w": 1496,
+  "h": 1015
+ },
+ {
+  "id": "o-courting",
+  "src": "assets/photos/o-courting.jpg",
+  "thumb": "assets/photos/o-courting-s.jpg",
+  "era": "older",
+  "chapter": "ife",
+  "caption": "Gazing at his future wife, in their courting days.",
+  "w": 1449,
+  "h": 1085
+ },
+ {
+  "id": "o-aisle",
+  "src": "assets/photos/o-aisle.jpg",
+  "thumb": "assets/photos/o-aisle-s.jpg",
+  "era": "older",
+  "chapter": "ife",
+  "caption": "Down the aisle on the wedding day.",
+  "w": 1035,
+  "h": 1460
+ },
+ {
+  "id": "o-altar",
+  "src": "assets/photos/o-altar.jpg",
+  "thumb": "assets/photos/o-altar-s.jpg",
+  "era": "older",
+  "chapter": "ife",
+  "caption": "At the altar on the wedding day.",
+  "w": 1460,
+  "h": 1028
+ },
+ {
+  "id": "o-sofa",
+  "src": "assets/photos/o-sofa.jpg",
+  "thumb": "assets/photos/o-sofa-s.jpg",
+  "era": "older",
+  "chapter": "ife",
+  "caption": "Together on the sofa.",
+  "w": 1492,
+  "h": 1028
+ },
+ {
+  "id": "o-desk",
+  "src": "assets/photos/o-desk.jpg",
+  "thumb": "assets/photos/o-desk-s.jpg",
+  "era": "older",
+  "chapter": "accountant",
+  "caption": "At his desk, among the files.",
+  "w": 1409,
+  "h": 1006
+ },
+ {
+  "id": "o-office",
+  "src": "assets/photos/o-office.jpg",
+  "thumb": "assets/photos/o-office-s.jpg",
+  "era": "older",
+  "chapter": "accountant",
+  "caption": "At the office, going through papers.",
+  "w": 1354,
+  "h": 920
+ },
+ {
+  "id": "o-car",
+  "src": "assets/photos/o-car.jpg",
+  "thumb": "assets/photos/o-car-s.jpg",
+  "era": "older",
+  "chapter": "accountant",
+  "caption": "Sharp in a navy suit, beside the car.",
+  "w": 1024,
+  "h": 1472
+ },
+ {
+  "id": "o-suit",
+  "src": "assets/photos/o-suit.jpg",
+  "thumb": "assets/photos/o-suit-s.jpg",
+  "era": "older",
+  "chapter": "accountant",
+  "caption": "In a dark suit and striped tie.",
+  "w": 1028,
+  "h": 1480
+ },
+ {
+  "id": "o-adire",
+  "src": "assets/photos/o-adire.jpg",
+  "thumb": "assets/photos/o-adire-s.jpg",
+  "era": "older",
+  "chapter": "home",
+  "caption": "In blue and white adire, with a little one in his arms.",
+  "w": 1020,
+  "h": 1496
+ },
+ {
+  "id": "o-back",
+  "src": "assets/photos/o-back.jpg",
+  "thumb": "assets/photos/o-back-s.jpg",
+  "era": "older",
+  "chapter": "home",
+  "caption": "On the phone, with a little one on his back.",
+  "w": 1560,
+  "h": 1024
+ },
+ {
+  "id": "o-agbada-baby",
+  "src": "assets/photos/o-agbada-baby.jpg",
+  "thumb": "assets/photos/o-agbada-baby-s.jpg",
+  "era": "older",
+  "chapter": "home",
+  "caption": "In white agbada and fila, holding a baby.",
+  "w": 1032,
+  "h": 1476
+ },
+ {
+  "id": "o-bishop",
+  "src": "assets/photos/o-bishop.jpg",
+  "thumb": "assets/photos/o-bishop-s.jpg",
+  "era": "older",
+  "chapter": "abundant-life",
+  "caption": "With a bishop at a church occasion.",
+  "w": 958,
+  "h": 1379
+ },
+ {
+  "id": "o-dedication",
+  "src": "assets/photos/o-dedication.jpg",
+  "thumb": "assets/photos/o-dedication-s.jpg",
+  "era": "older",
+  "chapter": "abundant-life",
+  "caption": "At a child dedication in church.",
+  "w": 1405,
+  "h": 926
+ },
+ {
+  "id": "o-omolarubawa",
+  "src": "assets/photos/o-omolarubawa.jpg",
+  "thumb": "assets/photos/o-omolarubawa-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "Omolarubawa. All in white, from cap to shoes.",
+  "w": 1055,
+  "h": 1490
+ },
+ {
+  "id": "o-deckchair",
+  "src": "assets/photos/o-deckchair.jpg",
+  "thumb": "assets/photos/o-deckchair-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "Relaxing on a deckchair in the park.",
+  "w": 965,
+  "h": 693
+ },
+ {
+  "id": "o-settee",
+  "src": "assets/photos/o-settee.jpg",
+  "thumb": "assets/photos/o-settee-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "On a striped settee, in a grey suit.",
+  "w": 1448,
+  "h": 1028
+ },
+ {
+  "id": "o-baby-couple",
+  "src": "assets/photos/o-baby-couple.jpg",
+  "thumb": "assets/photos/o-baby-couple-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "A family moment with a new baby.",
+  "w": 1488,
+  "h": 1036
+ },
+ {
+  "id": "o-children",
+  "src": "assets/photos/o-children.jpg",
+  "thumb": "assets/photos/o-children-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "Surrounded by the children.",
+  "w": 1404,
+  "h": 943
+ },
+ {
+  "id": "o-lace",
+  "src": "assets/photos/o-lace.jpg",
+  "thumb": "assets/photos/o-lace-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "In matching lace, at home.",
+  "w": 980,
+  "h": 1532
+ },
+ {
+  "id": "o-party",
+  "src": "assets/photos/o-party.jpg",
+  "thumb": "assets/photos/o-party-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "In matching aso-oke at a party.",
+  "w": 1394,
+  "h": 957
+ },
+ {
+  "id": "o-programme",
+  "src": "assets/photos/o-programme.jpg",
+  "thumb": "assets/photos/o-programme-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "In matching aso-oke, reading the programme.",
+  "w": 931,
+  "h": 1397
+ },
+ {
+  "id": "o-table",
+  "src": "assets/photos/o-table.jpg",
+  "thumb": "assets/photos/o-table-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "Friends and family around the table.",
+  "w": 1472,
+  "h": 1000
+ },
+ {
+  "id": "o-graduation",
+  "src": "assets/photos/o-graduation.jpg",
+  "thumb": "assets/photos/o-graduation-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "A graduation day at home.",
+  "w": 1460,
+  "h": 1028
+ },
+ {
+  "id": "o-gathering",
+  "src": "assets/photos/o-gathering.jpg",
+  "thumb": "assets/photos/o-gathering-s.jpg",
+  "era": "older",
+  "chapter": "",
+  "caption": "A large gathering, photographed outdoors.",
+  "w": 1398,
+  "h": 929
+ },
+ {
+  "id": "n-portrait",
+  "src": "assets/photos/n-portrait.jpg",
+  "thumb": "assets/photos/n-portrait-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "Portrait in light blue agbada and fila.",
+  "w": 1099,
+  "h": 1280
+ },
+ {
+  "id": "n-blue-seated",
+  "src": "assets/photos/n-blue-seated.jpg",
+  "thumb": "assets/photos/n-blue-seated-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "In light blue agbada, studio portrait.",
+  "w": 1091,
+  "h": 1600
+ },
+ {
+  "id": "n-blue-flow",
+  "src": "assets/photos/n-blue-flow.jpg",
+  "thumb": "assets/photos/n-blue-flow-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "Agbada in full flow.",
+  "w": 1148,
+  "h": 1600
+ },
+ {
+  "id": "n-red-chair",
+  "src": "assets/photos/n-red-chair.jpg",
+  "thumb": "assets/photos/n-red-chair-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "In cream and wine agbada, on the red chair.",
+  "w": 1118,
+  "h": 1600
+ },
+ {
+  "id": "n-grey-smile",
+  "src": "assets/photos/n-grey-smile.jpg",
+  "thumb": "assets/photos/n-grey-smile-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "All smiles in grey and red.",
+  "w": 854,
+  "h": 1280
+ },
+ {
+  "id": "n-grey-seated",
+  "src": "assets/photos/n-grey-seated.jpg",
+  "thumb": "assets/photos/n-grey-seated-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "In a grey suit and red tie.",
+  "w": 854,
+  "h": 1281
+ },
+ {
+  "id": "n-check",
+  "src": "assets/photos/n-check.jpg",
+  "thumb": "assets/photos/n-check-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "In a checked blazer, studio portrait.",
+  "w": 1112,
+  "h": 1600
+ },
+ {
+  "id": "n-fan",
+  "src": "assets/photos/n-fan.jpg",
+  "thumb": "assets/photos/n-fan-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "In matching blue at a celebration.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-carpet",
+  "src": "assets/photos/n-carpet.jpg",
+  "thumb": "assets/photos/n-carpet-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "Making an entrance on the red carpet.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-trad-six",
+  "src": "assets/photos/n-trad-six.jpg",
+  "thumb": "assets/photos/n-trad-six-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "Celebrating at a traditional wedding.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-trad-three",
+  "src": "assets/photos/n-trad-three.jpg",
+  "thumb": "assets/photos/n-trad-three-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "All smiles at a traditional wedding.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-trad-four",
+  "src": "assets/photos/n-trad-four.jpg",
+  "thumb": "assets/photos/n-trad-four-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "With the couple at a traditional wedding.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-front-row",
+  "src": "assets/photos/n-front-row.jpg",
+  "thumb": "assets/photos/n-front-row-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "In the front row, in cream and wine aso-oke.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-white-wedding",
+  "src": "assets/photos/n-white-wedding.jpg",
+  "thumb": "assets/photos/n-white-wedding-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "Dancing at a white wedding.",
+  "w": 1066,
+  "h": 1600
+ },
+ {
+  "id": "n-coral",
+  "src": "assets/photos/n-coral.jpg",
+  "thumb": "assets/photos/n-coral-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "In coral beads and cream and wine agbada.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-spray",
+  "src": "assets/photos/n-spray.jpg",
+  "thumb": "assets/photos/n-spray-s.jpg",
+  "era": "newer",
+  "chapter": "",
+  "caption": "Joining the dance at a wedding reception.",
+  "w": 1600,
+  "h": 1066
+ }
+]

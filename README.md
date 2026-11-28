@@ -1,0 +1,32 @@
+# STA@70
+
+Website for the 70th birthday of Rev. Samuel Taiwo Adewole, Thursday 3 December 2026.
+A static site for GitHub Pages: no server and no paid services.
+
+## Where things live
+
+| What | Where | Who updates it |
+|---|---|---|
+| Curated goodwill messages | `data/messages.json` | Claude, from WhatsApp batches |
+| Life chapters | `data/chapters.json` | Claude, from the family's stories |
+| Photos | `assets/photos/` and `data/photos.json` (`era`: `older` or `newer`, optional `chapter`) | Claude |
+| New messages, videos, stream links | Google Sheet (tabs `Messages`, `Videos`, `Settings`, `Form responses 1`) | Family, from a phone |
+| Visitor messages | Google Form linked to the Sheet | Visitors |
+| Sheet ID, Form, stream defaults, RSVP | `config.js` | Claude |
+
+## Google Sheet tabs
+
+Create all four tabs, even if empty (a missing tab makes Google return the first tab instead).
+
+- **Messages**: Name, Relationship, Message, Quote (optional), Title (optional), Hide
+- **Videos**: Name, YouTube link, Caption, Hide
+- **Settings**: Key, Value. Keys: `thanksgiving youtube`, `reception youtube`, `whatsapp`, `tosin phone`, `opeyemi phone`
+- **Form responses 1**: created by the Form. Add a column `Hide` at the end.
+
+Type anything in a row's Hide column to take it off the site. Share the Sheet as "Anyone with the link can view".
+
+## Notes
+
+- Relationship values: Family, Church, Christ's School, Work, Friends (other words are matched sensibly).
+- `#reason-12` opens message 12 directly, for sharing on WhatsApp.
+- After the domain is bought, add a `CNAME` file and set `og:image` in `index.html` to the full address of `assets/og.jpg`.
