@@ -4,7 +4,7 @@
   "src": "assets/photos/o-naming.jpg",
   "thumb": "assets/photos/o-naming-s.jpg",
   "era": "older",
-  "chapter": "home",
+  "chapter": "zaria",
   "caption": "At the naming ceremony of their first child, with Mummy already back in heels.",
   "w": 1496,
   "h": 1015
@@ -164,7 +164,7 @@
   "src": "assets/photos/o-settee.jpg",
   "thumb": "assets/photos/o-settee-s.jpg",
   "era": "older",
-  "chapter": "",
+  "chapter": "convinced",
   "caption": "On a striped settee, in a grey suit.",
   "w": 1448,
   "h": 1028
@@ -174,7 +174,7 @@
   "src": "assets/photos/o-baby-couple.jpg",
   "thumb": "assets/photos/o-baby-couple-s.jpg",
   "era": "older",
-  "chapter": "",
+  "chapter": "zaria",
   "caption": "A family moment with a new baby.",
   "w": 1488,
   "h": 1036
@@ -184,7 +184,7 @@
   "src": "assets/photos/o-children.jpg",
   "thumb": "assets/photos/o-children-s.jpg",
   "era": "older",
-  "chapter": "",
+  "chapter": "home",
   "caption": "Surrounded by the children.",
   "w": 1404,
   "h": 943
@@ -314,7 +314,7 @@
   "src": "assets/photos/n-check.jpg",
   "thumb": "assets/photos/n-check-s.jpg",
   "era": "newer",
-  "chapter": "",
+  "chapter": "convinced",
   "caption": "In a checked blazer, studio portrait.",
   "w": 1112,
   "h": 1600
@@ -374,7 +374,7 @@
   "src": "assets/photos/n-front-row.jpg",
   "thumb": "assets/photos/n-front-row-s.jpg",
   "era": "newer",
-  "chapter": "",
+  "chapter": "kept",
   "caption": "In the front row, in cream and wine aso-oke.",
   "w": 1600,
   "h": 1066
@@ -404,7 +404,7 @@
   "src": "assets/photos/n-spray.jpg",
   "thumb": "assets/photos/n-spray-s.jpg",
   "era": "newer",
-  "chapter": "",
+  "chapter": "kept",
   "caption": "Joining the dance at a wedding reception.",
   "w": 1600,
   "h": 1066

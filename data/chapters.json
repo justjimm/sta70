@@ -3,7 +3,7 @@
   "id": "flag",
   "when": "1960",
   "title": "A green and white flag",
-  "text": "Samuel Taiwo Adewole was born on 3 December 1956 in Ikoro-Ekiti. To many he is still “Baba Ekiti”, Ekiti to his core and Lagos by grace.\n\nHis father was involved in the cooperative movement and travelled often to Lagos, and in the village he was known as Babington. At baptism he took the name Benjamin, and to his son he is B.B. Adewole. Adewole was his father’s own name; his grandfather was Ajayigbe. Yet every one of his father’s children carries Adewole.\n\nHis earliest memories are of a celebration, and of a move. When his grandmother died, around 1962, the family left his maternal grandmother’s house, where they had been living, for his father’s house.",
+  "text": "Samuel Taiwo Adewole was born on 3 December 1956 in Ikoro-Ekiti. To many he is still “Baba Ekiti”, Ekiti to his core and Lagos by grace.\n\nHis father was involved in the cooperative movement and travelled often to Lagos, and in the village he was known as Babington. At baptism he took the name Benjamin, and to his son he is B.B. Adewole. Adewole was his father’s own name; his grandfather was Ajayigbe. Yet every one of his father’s children carries Adewole.\n\nHis earliest memories are of a celebration, and of a move. When his grandmother died, around 1962, the family left his maternal grandmother’s house, where they had been living, for his father’s house. Before secondary school, the only journeys he made beyond the village were with that maternal grandmother, a petty trader who travelled far for her stock: to Abuja, the town now called Suleja, and in 1966 as far as Gwagwalada.",
   "words": [
    "I think my first memory is the Independence celebration. I went to my brother’s school. We ate rice, and I don’t know whether the cup I brought home was my own or was their own. I remember I had a green and white flag, and I had a particular plastic cup. But I know I wasn’t a member of that school.",
    "There was a similar celebration in 1963, when we became a Republic. It wasn’t as big as the one of 1960. So I can’t remember whether it’s the first one or the second one. But I guess it’s the second one.",
@@ -17,7 +17,7 @@
   "id": "primary",
   "when": "1964",
   "title": "St. Michael’s, Ikoro-Ekiti",
-  "text": "In January 1964 he started Primary One at St. Michael’s Anglican Primary School, Ikoro-Ekiti. There was no kindergarten; he went straight into primary school, and he finished in 1969.\n\nBy his own modest account he was “a little above average”. Those who were there remember him leading his class in every subject.",
+  "text": "In January 1964 he started Primary One at St. Michael’s Anglican Primary School, Ikoro-Ekiti. There was no kindergarten; he went straight into primary school, and he finished in 1969.\n\nBy his own modest account he was “a little above average”. He cannot remember ever coming second in his class.",
   "words": [
    "I started primary school in 1964. That one I remember very well. I still remember my teacher, Mr. Kayode, who was then the headmaster of the school.",
    "Reasonably, I was a little above average student. I can’t remember when I came second in my class from primary one to six."
@@ -29,12 +29,14 @@
   "id": "waiting",
   "when": "1969",
   "title": "The waiting years",
-  "text": "Primary school ended in 1969, but secondary school did not begin for another three years. His primary six teacher thought so highly of him that he bought the entrance examination form with his own money, but his father did not allow him to sit the exam. In 1970 he wrote the exam and passed, and did not go. In 1971 he passed again, attended the interview, and his father paid the deposit. He still did not go. 1972 came and went without a single exam.\n\nIn January 1973, at sixteen, he walked into Form One at Christ’s School, Ado-Ekiti.",
+  "text": "Primary school ended in 1969, but secondary school did not begin for another three years. His primary six teacher thought so highly of him that he bought the entrance examination form with his own money, but his father did not allow him to sit the exam. In 1970 he wrote the exam and passed, and did not go. In 1971 he passed again, attended the interview, and his father paid the deposit. Still he did not go. Through 1972 he sat no exam at all, and spent the season working on the family farm.\n\nThen, in the first days of January 1973, his father called him and sent him to Ado-Ekiti, to a revered teacher from the village who was senior on the staff of Christ’s School. The teacher sent him on to the senior prefect, who looked down a list in his hand and told him his classes and his house. That was how he learnt that he had been admitted.\n\nOnly much later did he come to understand his father’s silence.",
   "words": [
    "When I talk about it, I just want to use it to praise the name of the Lord, because it’s God’s doing. It’s really God’s doing.",
    "In 1969, Mr. Ilesanmi, who was my primary six teacher, obtained forms for me and another boy in appreciation of our brilliance. He used his own money to do it. When it was time to go and write the exam, my father did not allow us to go. And it’s not like today that you can go to your father and say, why is this, sir? We were just looking.",
-   "In 1971, I wrote the exam. I passed. I did the interview, and he paid the deposit. I still did not go.",
-   "But to the glory of God, the whole of 1972, I didn’t sit for any exam."
+   "In 1971, I wrote the exam. I passed. I did the interview, and he paid the deposit. I still did not go. About November, December of that year, I couldn’t talk to him, but I engaged my senior brother to help me ask him what was the matter, because at that time I needed to have obtained the prospectus and begin to buy things.",
+   "The whole of 1972, I didn’t sit for any exam. The whole thing was hopeless.",
+   "By the time I got to him, he looked at a list in his hand, and he told me that I would be in Form 1S in the morning in the girls’ school, and Form 1C in the evening at the boys’ school, and that my house is Harding House, Block 1. That was how I got to know that I’ve been admitted.",
+   "I think my father was afraid for me, and he couldn’t tell me. Later on I realised that the man was in great pain."
   ],
   "told": "Told in his own words, in conversation with his family.",
   "label": "Chapter three"
@@ -42,9 +44,13 @@
  {
   "id": "christs-school",
   "when": "1973",
-  "label": "Chapter four",
   "title": "Christ’s School, Ado-Ekiti",
-  "text": "On 5 January 1973 he walked into Form One at Christ’s School, Ado-Ekiti, as part of the 73/77 set. After the waiting years he was a little older than most of his classmates, and they naturally deferred to him. He lived in Harding House, and his set gave him the names “Wolest” and “Wolestegbe”.\n\nHe became Senior Prefect. Classmates remember him rescuing the juniors, the “Aje Butter”, from sleeping under the bunks. They remember him organising the set to perform “Efunsetan Aniwura” and taking it round Ekiti schools, including Doherty Memorial Grammar School, Ijero, and Ekiti Parapo College, Ido-Ekiti. They travelled in the school truck, “Pako”, with no teacher. He led them, and there was no incident.\n\nFifty years on, his classmates still call him “my SP”.",
+  "text": "In January 1973 he walked into Form One at Christ’s School, Ado-Ekiti, as part of the 73/77 set. He had never lived away from home. He was three years older than his classmates, and they called him “Baba”. At least half of them came from Akure, Ibadan and Lagos, many the children of old students, and English was the first hurdle. He cleared it quickly: he was made class captain in Form One, and when he came first in the first English examination he became the boys’ librarian for his set.\n\nHe lived in Harding House, and his set gave him the names “Wolest” and “Wolestegbe”. He, in turn, gave everyone a pet name, and even Christianised a few. In Form Five he became Senior Prefect. Classmates remember him rescuing the juniors, the “Aje Butter”, from sleeping under the bunks. They remember him organising the set to perform “Efunsetan Aniwura” and taking it round Ekiti schools, including Doherty Memorial Grammar School, Ijero, and Ekiti Parapo College, Ido-Ekiti. They travelled in the school truck, “Pako”, with no teacher. He led them, and there was no incident.\n\nFifty years on, his classmates still call him “my SP”.",
+  "words": [
+   "If I had gone in, I ought to have gone in as early as 1970 January. I came in 1973 January, meaning that I’ve lost three years. They called me Baba.",
+   "I had been coming first in the village, and I did not see any reason why I shouldn’t come first in Christ’s School. It was a serious challenge when I got to school, especially speaking English. But God helped me. God really helped me.",
+   "Maybe because of my age or my physique, I was appointed class captain right in class one. My first significant achievement was that I became a librarian for my set, because I came first in English."
+  ],
   "quote": "The confidence became leadership. The maturity became wisdom. The strong character became integrity.",
   "quoteBy": "Kunle Lawal Jinadu",
   "sources": [
@@ -54,16 +60,38 @@
    "Old Boy Sola Afonja",
    "Olori Funmilayo Adegoke",
    "Old Boy Bamidele Adu",
+   "Mrs Olubunmi Adeyemi (née Aderibigbe)",
    "Abolaji (Agunbiade) Fatiregun",
    "Dapo Akinola"
-  ]
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter four"
+ },
+ {
+  "id": "two-shillings",
+  "when": "1975",
+  "title": "Two shillings for the road",
+  "text": "His father had been unwell since 1974. By early 1975 the illness had gone very far.\n\nOne afternoon in February 1975, as the bell rang for the end of study, he had a sudden sense that his father might die that weekend. He took the money he always kept in his locker for the journey home, slipped out of school, and went straight to Ikoro-Ekiti. When they told his father that Taiye had come, he struggled to open his eyes. He died that night.\n\nHe went back to school with his fees long unpaid. At Christ’s School a bright student who owed fees could still attend classes and use the library; he simply could not eat in the dining hall. He lived on gari. Then help he had not known about arrived: the school had put his name forward for a government scholarship, and it carried him from Form Three to the end of Form Five. From then on, an uncle made sure he spent his school holidays in Lagos.",
+  "words": [
+   "I have a style, and the style is that no matter how terrible it is, I must have enough money to take me back home. I never needed more than two shillings to go back home.",
+   "As they rang the bell for end of study that afternoon, I just felt that my father might die this weekend. And it occurred to me that if he does not die this weekend, he will survive this sickness. So I went to my locker, picked the money up, and I stole out. I went straight home to the village.",
+   "What I felt to do was to wake him up and say, you can’t die now, because if you know what is on ground for me, you can’t die. You must settle me.",
+   "There’s a beauty in Christ’s School. If you’re a brilliant guy and you have not paid your fees, the only thing you will suffer is your food in the dining hall. But you are allowed to classes, you are allowed to the library. And food is not a big deal to me that time. I always have my gari.",
+   "After I had finished my school cert, I went back to school and collected, I think, as much as 24 naira as excess of disbursement over my need. Poverty, it was a serious one, but thank God, because that scholarship came."
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter five"
  },
  {
   "id": "accountant",
-  "when": "Career",
-  "label": "Chapter five",
+  "when": "1978",
   "title": "The accountant",
-  "text": "Good grades carried him into accountancy. He started as a trainee accountant with the then Peat Marwick, Ani, Ogunde & Co., and grew into a chartered accountant, an accomplished tax expert and the managing partner of Taiye Adewole & Co. Those who work with him speak of the detail: he takes careful note of everything, and makes sure even people outside the profession can follow his presentations. Friends of the family say he often works until the break of dawn.\n\nHis work has also been a way of lifting people up. He was financial consultant and auditor to Beta Bridges for three years, and helped hire and train its first accountants. He stood by a young graduate through his first accounting job, and kept checking on him.",
+  "text": "He had dreamt of aeronautical engineering, but that meant study abroad, and physics was not going as well as he wanted. In Form Five he moved to economics. A young man from his village, an articled clerk preparing for his final examinations, had answered enough of his questions: accountancy was shorter, it was practical, and he could train on the job.\n\nHe moved to Lagos in January 1978 and on 1 March started as a trainee at Peat Marwick, using the firm’s Marina post office box as his own address. Most of his fellow trainees were graduates. He had his School Certificate and a correspondence course with Foulks Lynch of London, and he passed his ICAN examinations in record time. He qualified as a chartered accountant before his secondary school classmates had graduated from university.\n\nHe went on to be finance manager at a German company supplying engineering materials and tools, then at a cycle company in Zaria, and later built his own practice. Today he is the managing partner of Taiye Adewole & Co. and an accomplished tax expert. Those who work with him speak of the detail: he takes careful note of everything, and makes sure even people outside the profession can follow his presentations. Friends of the family say he often works until the break of dawn.\n\nHis work has also been a way of lifting people up. He was financial consultant and auditor to Beta Bridges for three years, and helped hire and train its first accountants. He stood by a young graduate through his first accounting job, and kept checking on him.",
+  "words": [
+   "The truth is that I had ambition. I wanted to study aeronautic engineering. And at that time, you can’t study aeronautic engineering if you don’t travel out of Nigeria. It never occurred to me that one can even sponsor himself.",
+   "I had a girlfriend called the Institute of Chartered Accountants of Nigeria. I was preoccupied with the fact that my mates are in the university, and I was busy working. The only thing I could show off is to ensure that by the time they are graduating, I would have become a chartered accountant. And God, in His infinite mercy, gave me that desire.",
+   "Christ’s School, you cannot dress without tucking in. The tie came from the fact that I’m an accountant. Up till now I still don’t feel comfortable wearing a shirt without tucking it in."
+  ],
   "quote": "I am proud to pronounce that he helped to lay the foundation of my professional career.",
   "quoteBy": "Saubana Ajasa",
   "sources": [
@@ -74,15 +102,23 @@
    "Taiwo Soremekun",
    "Blessing Jesutinmida",
    "Oludolapo Oluwaniyi",
-   "Kunle Okepesan"
-  ]
+   "Kunle Okepesan",
+   "Col Kingsley Bolorunduro (rtd), fdc"
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter six"
  },
  {
   "id": "ife",
   "when": "At 28",
-  "label": "Chapter six",
   "title": "Fridays to Ife",
-  "text": "At 28, he travelled from Lagos to Ife every Friday after work for nine months, until Bimbo said yes. Her friend Bisi Anyadike calls him the only Ekiti man she knows who is really, really romantic.\n\nHis sense of humour was already in full form. Bisi’s future husband, Chima, was abroad on study leave when Taiye rang him from Nigeria, introduced himself as Bisi’s new boyfriend, and let the silence run before asking whether he knew one Bimbo Oroge. Then he laughed. They have been friends ever since.\n\nMary Abimbola became his wife. A relative who has known them for close to four decades calls them an inseparable couple. Friends say they still call each other sweetheart and exchange love notes.",
+  "text": "A niece at the University of Ife introduced him to Bimbo, and from the first evening he made his intentions plain. At 28, he travelled from Lagos to Ife every Friday after work for nine months. He wrote letters, turned up where he had not been invited, and drove two of her friends to Oyo and back in one evening because she asked. Her friend Bisi Anyadike calls him the only Ekiti man she knows who is really, really romantic.\n\nHis sense of humour was already in full form. Bisi’s future husband, Chima, was abroad on study leave when Taiye rang him from Nigeria, introduced himself as Bisi’s new boyfriend, and let the silence run before asking whether he knew one Bimbo Oroge. Then he laughed. They have been friends ever since.\n\nMary Abimbola became his wife in May 1985. A relative who has known them for close to four decades calls them an inseparable couple. Friends say they still call each other sweetheart and exchange love notes.",
+  "words": [
+   "I did not hide my intention from day one. I wasn’t looking for a girlfriend. I’m looking for somebody I want to marry.",
+   "I didn’t know what to do. I can write letters. So I started writing letters, and where she didn’t invite me, I managed to get there.",
+   "She said, well, it’s not as if I like you. I think I don’t like you, but since you won’t let me rest, let me say yes now. But if I find somebody that I prefer to you, I will leave that same minute. I thank God she has not found that person today.",
+   "She just said, Taiye, shall we take them to Oyo? There’s nothing she said then I can say no to. We didn’t get back to Ife until past ten in the evening. I don’t know why I didn’t say no. But I think it’s love."
+  ],
   "quote": "He still looks at Bimbo like he looked at her in Ife all those years ago.",
   "quoteBy": "Bisi Anyadike",
   "sources": [
@@ -91,14 +127,63 @@
    "Abolaji (Agunbiade) Fatiregun",
    "Josiah O.A",
    "Rev. and Pst. Mrs Mike Somoye"
-  ]
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter seven"
+ },
+ {
+  "id": "zaria",
+  "when": "1986",
+  "title": "Zaria",
+  "text": "In June 1986, a year after the wedding, he left a better-paid position in Lagos for a finance manager’s job in Zaria. The move was not about work. The couple were waiting on the Lord for children, and they wanted distance from the questions, the sympathy and the well-meant remedies of people close by. Mummy joined him that August.\n\nHis first Sunday in Zaria was at St. Andrew’s Anglican Church, a lively congregation of university staff and professionals, led by a young vicar, a former soldier, who later became an archbishop. He had been baptised as a boy and had grown up in the church, but that Sunday, in July 1986, he stood up on his own and gave his life to Christ.\n\nBefore the year was out, they were expecting their first child.",
+  "words": [
+   "Zaria did not offer anything near what I was earning in Lagos. But it was to take us away from the focus, away from the people you don’t know who is sympathising with you or not. Because we were waiting on the Lord for the fruit of the womb.",
+   "I didn’t marry this woman because I want a child in the first instance. When God is ready to give us a child, He will give us a child.",
+   "I was convinced that for you to be a child of God, you need to be able to refer to a day that you became a Christian. It was a prompting, I believe, by the Holy Ghost, because I was alone and I was prompted to stand up and receive Christ.",
+   "It was as if we will not have a child until we get to Zaria. I moved to Zaria in June. She joined me in August, very early August. And I think by September or October she had become pregnant."
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter eight"
+ },
+ {
+  "id": "abundant-life",
+  "when": "1992",
+  "title": "Ordained through service",
+  "text": "In 1992 a friend who had recently moved to Agege invited the family to Abundant Life Gospel Church. They were content at All Saints Anglican Church, near enough to home to walk to. They came once, at his invitation, and they have stayed for more than thirty years.\n\nHe came in as a layman and took on more responsibility year after year, until he was ordained, and then ordained to higher ranks. Today he is Reverend, one of the senior pastors at the headquarters, and to many simply “Daddy”. His wife is Reverend Mrs Bimbo Adewole.\n\nFor more than 25 years the two of them have served together in the Marriage Counselling Unit, guiding couples before and after their weddings. He supported the branch pastor at Grace Centre, supervised the Ushering Unit, and as Supervisor of the Evangelism Department he leads by example, in cash and in kind, year after year. He hosts brethren from outside Lagos during programmes such as Superfest, and when a member misses church, he is the one who calls.\n\nSome who first met him at the Fagba branch in 1996 still call him their mentor, and friends who first worshipped beside him more than thirty years ago are still worshipping beside him today. At seventy, the Elders’ Fellowship is welcoming him into its ranks.",
+  "words": [
+   "Abundant Life came because of a friend. It was him that actually preached the gospel of Abundant Life to us. We felt we were doing well at our Anglican base. Then we came to this place one time on his invitation, and here we are.",
+   "I cannot forget Abundant Life Gospel Church, because they’ve been a major player in my life."
+  ],
+  "quote": "What a rare gift it is to possess authority and yet communicate with compassion.",
+  "quoteBy": "Evangelist Amoo Jacob",
+  "sources": [
+   "Deacon Ayobami Kolapo",
+   "Josiah O.A",
+   "Evangelist Amoo Jacob",
+   "Evangelist Mike Ilori",
+   "Adeyemi Wuraola",
+   "Daddy Adeosun",
+   "Deaconess Elder Hannah Mojisola Fadiji",
+   "Bose Akinnibosun",
+   "Rev. and Pst. Mrs Mike Somoye",
+   "Rev. Tunde Salawu",
+   "Kayode and Toyin Abolarinwa",
+   "Tayo and Keji Owolabi"
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter nine"
  },
  {
   "id": "home",
   "when": "Home",
-  "label": "Chapter seven",
   "title": "An open door",
-  "text": "Together they raised a family far larger than the one born to them. Alongside their own children, many others grew up under their roof as children of the house, Mummy’s younger siblings among them, each arriving at Ketu after secondary school. He raised them all with love and discipline rather than fear, and welcomed each of his sons’ wives with open arms. Today he is, in the words of one, “the daddy of everybody”.\n\nNobody leaves his house hungry, and the door, as one of them puts it, is still ajar.\n\nIt is also a house of prayer. Visitors remember the bell at 9 p.m. that called everyone to family devotion, with the daily devotional Every Day with Jesus.",
+  "text": "Together they raised a family far larger than the one born to them. Alongside their own sons, many others grew up under their roof as children of the house, Mummy’s younger siblings among them, each arriving at Ketu after secondary school. He raised them all with love and discipline rather than fear, and welcomed each of his sons’ wives with open arms. Today he is, in the words of one, “the daddy of everybody”.\n\nFor years the boys shared one room and the girls another, in a three-bedroom flat. In 2013 the family moved into the house they live in now, and for the first time every child had a room of their own. Even then the door stayed open: one couple lived with them for more than seven years, free of charge. Nobody leaves his house hungry, and the door, as one of them puts it, is still ajar.\n\nIt is also a house of prayer. Visitors remember the bell at 9 p.m. that called everyone to family devotion, with the daily devotional Every Day with Jesus.\n\nHis sons remember what that love cost him. When they were boarders at Mayflower School, a car ran over his leg one night as he changed a flat tyre at Ojota, on his way home from dropping a guest after a church programme. He had promised to visit that Sunday. He came during the week instead, by public transport, limping the long walk from the hostel. Going through the old family photographs, one of his sons noticed that there is one expression that is never put on: joy at having his children around him.",
+  "words": [
+   "I don’t think it’s intentional. I think it’s the makeup. When God helps you to help somebody and that person breaks through, you feel great. And I think that’s the whole essence of it.",
+   "A lot of time it’s not intended, but when it’s as if it’s falling into place, we can’t help it.",
+   "For the first time, each of my children have a room to themselves.",
+   "We don’t have a female child, but God has provided female children for us. They’ve been wonderful. They’ve been very, very wonderful."
+  ],
   "quote": "Once your identity is stamped by the Adewoles, then you become their burden to carry.",
   "quoteBy": "Josiah O.A",
   "sources": [
@@ -109,37 +194,53 @@
    "Sunday Precious Omoniyi",
    "Oluyinka Okubanjo",
    "Mr. Victor Alabi",
+   "Evangelist Mike Ilori",
    "Rev. and Pst. Mrs Mike Somoye"
-  ]
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter ten"
  },
  {
-  "id": "abundant-life",
-  "when": "Faith",
-  "label": "Chapter eight",
-  "title": "Ordained through service",
-  "text": "His ministry grew the way the rest of his life did: steadily, through service. He grew up as a layman in the Pentecostal church, and at Abundant Life Gospel Church he took on more responsibility year after year, until he was ordained, and then ordained to higher ranks. Today he is Reverend, one of the senior pastors at the headquarters, and to many simply “Daddy”. His wife is Reverend Mrs Bimbo Adewole.\n\nFor more than 25 years the two of them have served together in the Marriage Counselling Unit, guiding couples before and after their weddings. He supported the branch pastor at Grace Centre, supervised the Ushering Unit, and stood behind the Evangelism Department, in cash and in kind, year after year. He hosts brethren from outside Lagos during programmes such as Superfest, and when a member misses church, he is the one who calls.\n\nSome who first met him at the Fagba branch in 1996 still call him their mentor, and friends who first worshipped beside him more than thirty years ago are still worshipping beside him today. At seventy, the Elders’ Fellowship is welcoming him into its ranks.",
-  "quote": "What a rare gift it is to possess authority and yet communicate with compassion.",
-  "quoteBy": "Evangelist Amoo Jacob",
-  "sources": [
-   "Deacon Ayobami Kolapo",
-   "Josiah O.A",
-   "Evangelist Amoo Jacob",
-   "Adeyemi Wuraola",
-   "Daddy Adeosun",
-   "Deaconess Elder Hannah Mojisola Fadiji",
-   "Bose Akinnibosun",
-   "Rev. and Pst. Mrs Mike Somoye",
-   "Rev. Tunde Salawu",
-   "Kayode and Toyin Abolarinwa",
-   "Tayo and Keji Owolabi"
-  ]
+  "id": "convinced",
+  "when": "1999",
+  "title": "Convinced, then all in",
+  "text": "His children know two sides of him. He was the first working man his son knew to use a computer, and one of the first people they knew with a GSM phone: in 1999 he paid ₦39,900 for the handset and line, a great deal of money at the time, and his number still begins with one of the earliest prefixes.\n\nYet for years he would not allow a tubeless tyre near the family car. The first time he gave in, in 1988, two of the new tyres failed on the same spot on a long journey. And although he had first seen a cash machine on honeymoon in the United Kingdom in 1985, when an uncle walked up to the wall of a building and money came out, his first ATM card in Nigeria sat unused for six months. Today he cannot remember his last visit to a banking hall.",
+  "words": [
+   "I can’t imagine that a tyre can run without a tube. So that confirms my faithlessness in the tubeless tyre.",
+   "Honestly speaking, I was afraid, because machine and man, I’d never known that they could relate the way they relate today.",
+   "Sometimes I’m very slow to embrace technology, yes, but once I’m convinced I can do it, I will exploit it to the maximum.",
+   "If it looks very new and I can see the possibility, I want to exploit it. If what they say this thing can do is too good to be true, I want somebody who has done it and done it and done it over, to give me conviction.",
+   "I don’t want to lose. But sometimes I know when you don’t want to lose, you lose more."
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter eleven"
+ },
+ {
+  "id": "kept",
+  "when": "2018",
+  "title": "Brought out whole",
+  "text": "For fifteen years or more he recorded every naira that came in and went out in a single ledger, and year after year the line for health was almost empty. Then came two major operations in three years.\n\nIn 2018, tests for an unusual tiredness led his doctor to send him straight to hospital, and from there into surgery. He remembers being driven past the Awolowo House bridge on a Tuesday morning, and nothing more until he woke in intensive care the following Sunday. The doctors told the family to expect two weeks in hospital after the operation. He went home on the Thursday.\n\nIn March 2021 he needed surgery again, this time on his neck, after a problem with his left hand grew so serious that Mummy had to care for him. This time he was awake to every step and, by his own account, unafraid. Family, friends and his Christ’s School classmates rallied round, and he came out whole.",
+  "words": [
+   "After the Awolowo House bridge, I didn’t know where I was. Up to the following Sunday, when I saw myself in the ward, I didn’t know anything.",
+   "The doctor said we should prepare for two weeks post-surgery. The surgery was done on Saturday. By Thursday I was discharged home. That’s how kind God was.",
+   "In the matter of the second surgery, somehow I was not afraid. I don’t know what happened. It was so bad, but I wasn’t afraid. And God brought me out whole.",
+   "My classmates in Christ’s School raised money for me. It was then I disclosed to a bunch of them that I am not your classmate, that I’m supposed to be three years your senior. But God has made us friends, and we’ll be friends ever since."
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter twelve"
  },
  {
   "id": "seventy",
   "when": "2026",
-  "label": "Chapter nine",
   "title": "Seventy, and still giving",
-  "text": "On 3 December 2026 he turns seventy. He is still serving, still making new friends, and still picking up the phone to check on people. People who meet him rarely believe he is seventy. A friend of over thirty years says he has never once seen him angry.\n\nIn message after message, the same words keep coming back: humility, wisdom, generosity, and a quiet, gentle strength.",
+  "text": "On 3 December 2026 he turns seventy. His grandfather lived past a hundred, but no man descended from him had lived beyond sixty-five, and his own father died at sixty-five. He is the first to pass it.\n\nHe is still serving, still making new friends, still picking up the phone to check on people, and still learning. When he told his son that it was too late for the master’s degree he never did, his son asked who says it is over, and he agreed. People who meet him rarely believe he is seventy. A friend of over thirty years says he has never once seen him angry.\n\nIn message after message, the same words keep coming back: humility, wisdom, generosity, and a quiet, gentle strength.",
+  "words": [
+   "My father died at 65. From my grandfather, who lived for 100 plus, no male child had crossed 65 in our house. I am the first. It was a jinx that the Lord broke. I believe God.",
+   "From the look of things in 1969, 70, 71, 72, I was to go back to the farm. I thank God that somehow, God took me to Christ’s School, took me to Peat Marwick, took me through.",
+   "I’m learning a lot of things. These days, the technology makes things a lot easier to learn, particularly when you are not learning for exams.",
+   "There is no weekend I will not see all my children, all my grandchildren, except I’m not in Lagos, or except one is not in Lagos. They have shown that they love me, and I really, really love them.",
+   "We cannot finish testimony. The God of heaven spare each one of us, so that we can live much, much longer to love each other and to serve the Lord."
+  ],
   "quote": "Greatness is not measured by how loudly a man speaks, but by how deeply his life impacts others.",
   "quoteBy": "Oludolapo Oluwaniyi",
   "sources": [
@@ -147,6 +248,8 @@
    "Oluyinka Okubanjo",
    "Blessing Jesutinmida",
    "Oludolapo Oluwaniyi"
-  ]
+  ],
+  "told": "Told in his own words, in conversation with his family.",
+  "label": "Chapter thirteen"
  }
 ]
