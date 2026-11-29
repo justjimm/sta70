@@ -16,7 +16,7 @@ A static site for GitHub Pages: no server and no paid services.
 
 ## Google Sheet tabs
 
-Create all four tabs, even if empty (a missing tab makes Google return the first tab instead).
+Create all four tabs, even if empty. The site reads each tab by its ID (`sheetTabs` in `config.js`, the number after `gid=` in the address bar), so tabs can be renamed freely, but a deleted and recreated tab needs its new ID in `config.js`.
 
 - **Messages**: Name, Relationship, Message, Quote (optional), Title (optional), Hide
 - **Videos**: Name, YouTube link, Caption, Hide
