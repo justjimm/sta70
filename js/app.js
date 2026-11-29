@@ -15,6 +15,9 @@ const REL = { family: 'Family', church: 'Church family', school: "Christ's Schoo
 const SHORT = { all: 'All', family: 'Family', church: 'Church', school: "Christ's School", work: 'Work', friends: 'Friends' };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch (e) { return d } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) {} } };
 const BASE = location.href.split('#')[0];
+const intl = v => { let d = String(v || '').replace(/\D/g, ''); if (d.startsWith('0')) d = '234' + d.slice(1); return d };
+const fmtLocal = d => d.startsWith('234') && d.length === 13 ? `0${d.slice(3, 6)} ${d.slice(6, 9)} ${d.slice(9)}` : '+' + d;
+const waLink = (d, t) => `https://wa.me/${d}?text=` + encodeURIComponent(t);
 const TRAITS = [
   ['Humility', /\bhumb(le|ly)|humility/i, 'mention his humility'],
   ['Wisdom', /\bwis(e|dom)\b/i, 'speak of his wisdom'],
@@ -106,7 +109,7 @@ async function load() {
     const k = (pick(r, /key|setting|name/) || '').toLowerCase(), v = pick(r, /value/);
     if (!v) continue;
     (C.streams || []).forEach(s => { if (k.includes(s.key)) s.youtube = v });
-    if (k.includes('whatsapp')) C.whatsapp = v.replace(/\D/g, '');
+    if (k.includes('whatsapp')) C.whatsapp = intl(v);
     C.rsvp?.forEach(p => { if (k.includes(p.name.split(' ')[0].toLowerCase())) p.phone = v });
   }
 }
@@ -171,7 +174,11 @@ function shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const
 
 /* ---------- the day ---------- */
 function day() {
-  $('#rsvp').innerHTML = (C.rsvp || []).map(p => `<li><span>${esc(p.name)}</span>${p.phone ? `<a href="tel:+${esc(p.phone.replace(/\D/g, ''))}">+${esc(p.phone.replace(/\D/g, ''))}</a>` : ''}</li>`).join('');
+  $('#rsvp').innerHTML = (C.rsvp || []).map(p => {
+    const d = intl(p.phone), first = p.name.split(' ')[0];
+    const msg = `Good day ${first}. I am writing to RSVP for Rev. Samuel Taiwo Adewole's 70th birthday celebration on Thursday 3 December 2026.\n\nName: \nNumber attending: `;
+    return `<li><span class="who">${esc(p.name)}</span>${d ? `<span class="how"><a href="tel:+${d}">${esc(fmtLocal(d))}</a><a class="wa" target="_blank" rel="noopener" href="${esc(waLink(d, msg))}" aria-label="Message ${esc(first)} on WhatsApp">WhatsApp</a></span>` : ''}</li>`;
+  }).join('');
   $('#ics').addEventListener('click', () => {
     const f = d => new Date(d).toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
     const ev = (C.streams || []).map(s => ['BEGIN:VEVENT', `UID:${s.key}-sta70@adewole`, `DTSTAMP:${f(Date.now())}`, `DTSTART:${f(s.start)}`, `DTEND:${f(s.end)}`,
@@ -272,7 +279,8 @@ function closeReader() { dlg.close?.(); dlg.removeAttribute('open'); try { histo
 
 /* ---------- write ---------- */
 function form() {
-  const f = $('#form'), st = $('#fStatus');
+  const f = $('#form'), st = $('#fStatus'), wd = $('#waDirect');
+  if (wd && C.whatsapp) { wd.href = `https://wa.me/${C.whatsapp}`; wd.textContent = `Message the family on ${fmtLocal(C.whatsapp)}` }
   f.addEventListener('submit', async e => {
     e.preventDefault();
     const name = $('#fName').value.trim(), rel = $('#fRel').value, text = $('#fMsg').value.trim();
@@ -281,14 +289,13 @@ function form() {
     $('#fBtn').disabled = true;
     const m = { name, rel, text, quote: autoQuote(text), guest: true, mine: true, at: Date.now() };
     const ff = C.formFields || {};
+    const wa = C.whatsapp ? waLink(C.whatsapp, `Goodwill message for Rev. Samuel Taiwo Adewole at 70\n\n${text}\n\n${name} (${REL[rel]})`) : '';
+    if (wa) window.open(wa, '_blank', 'noopener');
     if (C.formAction && ff.name && ff.message) {
-      try { await fetch(C.formAction, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ [ff.name]: name, [ff.relation || 'x']: REL[rel], [ff.message]: text }) }) } catch (err) {}
-      st.textContent = 'Thank you. Your message is now on the wall.';
-    } else if (C.whatsapp) {
-      const a = document.createElement('a'); a.target = '_blank'; a.rel = 'noopener';
-      a.href = `https://wa.me/${C.whatsapp}?text=` + encodeURIComponent(`Goodwill message for Rev. Samuel Taiwo Adewole at 70\n\n${text}\n\n${name} (${REL[rel]})`);
-      document.body.append(a); a.click(); a.remove();
-      st.textContent = 'Thank you. WhatsApp has opened with your message; press send there so the family receives it.';
+      try { fetch(C.formAction, { method: 'POST', mode: 'no-cors', keepalive: true, body: new URLSearchParams({ [ff.name]: name, [ff.relation || 'x']: REL[rel], [ff.message]: text }) }).catch(() => {}) } catch (err) {}
+      st.innerHTML = wa ? `Thank you. Your message is now on the wall. WhatsApp has also opened so you can send it to the family; if it did not open, <a href="${esc(wa)}" target="_blank" rel="noopener">tap here</a>.` : 'Thank you. Your message is now on the wall.';
+    } else if (wa) {
+      st.innerHTML = `Thank you. WhatsApp has opened with your message; press send there so the family receives it. If it did not open, <a href="${esc(wa)}" target="_blank" rel="noopener">tap here</a>.`;
     } else st.textContent = 'Thank you. Your message is on the wall on this device. Sharing with everyone opens shortly.';
     const mine = store.get('sta70-mine', []); mine.push(m); store.set('sta70-mine', mine);
     m.no = S.msgs.length + 1; S.msgs.push(m); S.shuffled?.push(m);

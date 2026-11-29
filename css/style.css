@@ -128,7 +128,14 @@ dialog.lb{width:min(1100px,calc(100% - 16px));background:#14061f;color:var(--onp
 .sw.gold{background:var(--foil);margin-left:10px}
 .rsvp{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .rsvp li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600}
+.rsvp li{align-items:center}
+.rsvp .how{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .rsvp a{color:var(--goldink);font-weight:700;white-space:nowrap}
+.rsvp a.wa{font:700 13px var(--fb);color:#fff;background:#1f8f4e;border-radius:999px;padding:5px 12px;text-decoration:none}
+.rsvp a.wa:hover{background:#18763f}
+.alt-wa{margin:14px 0 0;color:var(--onplum);font-size:15.5px}
+.alt-wa a,.status a{color:var(--goldhi);font-weight:700}
+.alt-wa a{display:inline-block}
 
 /* streams */
 .streams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:24px}

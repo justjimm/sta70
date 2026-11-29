@@ -25,6 +25,11 @@ Create all four tabs, even if empty (a missing tab makes Google return the first
 
 Type anything in a row's Hide column to take it off the site. Share the Sheet as "Anyone with the link can view".
 
+Live links (account jjinfoforjimmy@gmail.com):
+- Sheet "STA@70 site data": https://docs.google.com/spreadsheets/d/1ajJ9iF9PuEgujbQcVlokvC_XqAEiaf9n1Tu8TDzA-68/edit
+- Form "STA@70 goodwill messages": https://docs.google.com/forms/d/e/1FAIpQLSegOsY7BlU50ChJufXs0DfxsA0LTprRpH0LxmT_Hm-xZfwWNQ/viewform
+- Settings values override `config.js` (WhatsApp line, RSVP numbers, stream links).
+
 ## Notes
 
 - Relationship values: Family, Church, Christ's School, Work, Friends (other words are matched sensibly).

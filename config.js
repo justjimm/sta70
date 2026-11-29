@@ -3,16 +3,16 @@
 window.STA = {
   // Google Sheet that the family updates (the long ID in the Sheet's web address).
   // Share it as "Anyone with the link can view". Tabs read: Messages, Videos, Settings, Form responses 1
-  sheetId: "",
+  sheetId: "1ajJ9iF9PuEgujbQcVlokvC_XqAEiaf9n1Tu8TDzA-68",
 
   // Google Form that receives "Leave a message" posts from visitors.
   // formAction ends in /formResponse; the entry numbers come from the Form's "Get pre-filled link".
-  formAction: "",
-  formFields: { name: "", relation: "", message: "" },
+  formAction: "https://docs.google.com/forms/d/e/1FAIpQLSegOsY7BlU50ChJufXs0DfxsA0LTprRpH0LxmT_Hm-xZfwWNQ/formResponse",
+  formFields: { name: "entry.908946514", relation: "entry.257473954", message: "entry.45716871" },
 
-  // If the Form is not set up yet, visitors can send their message to this WhatsApp number instead
-  // (international format, digits only, e.g. 2348012345678).
-  whatsapp: "",
+  // Family WhatsApp line. "Leave a message" also opens WhatsApp to this number so the family receives it.
+  // International format, digits only, e.g. 2348012345678.
+  whatsapp: "2348057163760",
 
   // Livestreams on the family YouTube channel. Paste the video ID or the full YouTube link.
   // Times are Lagos time (+01:00).
@@ -25,10 +25,10 @@ window.STA = {
       thumb: "assets/stream-reception.jpg" }
   ],
 
-  // RSVP contacts from the invitation. Add numbers in international format if you want them shown.
+  // RSVP contacts from the invitation, international format. Each shows a call link and a WhatsApp link.
   rsvp: [
-    { name: "Tosin Adewole", phone: "" },
-    { name: "Opeyemi Ishola", phone: "" }
+    { name: "Tosin Adewole", phone: "2348074105530" },
+    { name: "Opeyemi Ishola", phone: "2347069576625" }
   ],
 
   // Optional portrait for the cover, e.g. "assets/photos/cover.jpg"
