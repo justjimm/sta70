@@ -45,7 +45,8 @@ function parseCSV(t) {
 async function sheet(name) {
   if (!C.sheetId) return [];
   try {
-    const r = await fetch(`https://docs.google.com/spreadsheets/d/${encodeURIComponent(C.sheetId)}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(name)}&t=${Date.now()}`);
+    const g = (C.sheetTabs || {})[name], sel = g != null && g !== '' ? `gid=${encodeURIComponent(g)}` : `sheet=${encodeURIComponent(name)}`;
+    const r = await fetch(`https://docs.google.com/spreadsheets/d/${encodeURIComponent(C.sheetId)}/gviz/tq?tqx=out:csv&${sel}&t=${Date.now()}`);
     if (!r.ok) return [];
     const t = await r.text(); if (t.trim().startsWith('<')) return [];
     const rows = parseCSV(t); if (!rows.length) return [];

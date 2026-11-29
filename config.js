@@ -4,6 +4,8 @@ window.STA = {
   // Google Sheet that the family updates (the long ID in the Sheet's web address).
   // Share it as "Anyone with the link can view". Tabs read: Messages, Videos, Settings, Form responses 1
   sheetId: "1ajJ9iF9PuEgujbQcVlokvC_XqAEiaf9n1Tu8TDzA-68",
+  // Tab IDs (the number after "gid=" in the address bar when that tab is open). Google does not find these tabs reliably by name.
+  sheetTabs: { "Messages": "162831324", "Form responses 1": "1979000370", "Videos": "1437476229", "Settings": "1927786" },
 
   // Google Form that receives "Leave a message" posts from visitors.
   // formAction ends in /formResponse; the entry numbers come from the Form's "Get pre-filled link".
