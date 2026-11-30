@@ -744,9 +744,7 @@
   "name": "Mrs Margaret Onewo",
   "rel": "friends",
   "quote": "More years in good health and in the service of your Maker, sir.",
-  "text": "I congratulate you sir on this occasion of your 70th birthday. It is a milestone and God Almighty is to be greatly praised. You are a man that was so caring to our daddy Onewo when he heard that he had a partial stroke. At this time, you were just recovering from a procedure you had as I learnt. You would call to encourage us and this singular act, was well appreciated. More years in good health and in the service of your Maker, sir.",
-  "hidden": true,
-  "note": "Mentions Daddy's recent procedure and Mr Onewo's stroke. Held back until the family approves."
+  "text": "I congratulate you sir on this occasion of your 70th birthday. It is a milestone and God Almighty is to be greatly praised. You are a man that was so caring to our daddy Onewo when he heard that he had a partial stroke. At this time, you were just recovering from a procedure you had as I learnt. You would call to encourage us and this singular act, was well appreciated. More years in good health and in the service of your Maker, sir."
  },
  {
   "id": "julius-ojo",
@@ -765,13 +763,11 @@
  },
  {
   "id": "ademiju-mother",
-  "name": "(Name to confirm)",
+  "name": "Mama Ademiju",
   "rel": "family",
   "quote": "Daddy is a man that carries other people’s burdens until they are solved.",
   "text": "Daddy Adewole Taiwo: a man with a big heart, a man that gives without questioning.\nI remember when I gave birth to my bundle of joy Ademiju Praise, when Daddy and Mummy Adewole knew that I was back from the hospital they brought a big cooler of rice and chicken to entertain my people.\nDaddy is a man that carries other people’s burdens until they are solved.\nI remember after my surgery, to open my eyes I saw him beside me, thinking I was just imagining it. I asked my husband and he said he actually came to check on me.\nAfter the surgery he took care of me and my family for more than two months.\n\nDaddy, happy 70th birthday. The Lord continues to renew your strength in Him. Love you, Daddy.",
-  "title": "70th birthday of my daddy",
-  "hidden": true,
-  "note": "Unsigned. The writer is the mother of Ademiju Praise. Needs her name before it goes up."
+  "title": "70th birthday of my daddy"
  },
  {
   "id": "bolorunduro",
