@@ -129,7 +129,11 @@ function tick() {
 function noteHTML(m) { return `“${esc(m.quote)}”<b>${esc(m.name)}</b>` }
 function hero() {
   const hasP = !!C.portrait;
-  if (hasP) { const f = $('#portrait'); f.hidden = false; f.querySelector('img').src = C.portrait }
+  if (hasP) {
+    const f = $('#portrait'), im = f.querySelector('img'); f.hidden = false;
+    if (C.portraitSmall) { im.srcset = `${C.portraitSmall} 576w, ${C.portrait} 1280w`; im.sizes = '(min-width: 1000px) 46vw, 90vw' }
+    im.src = C.portrait;
+  }
   fit70(); document.fonts?.ready.then(fit70);
   if (RM) $('#foilAnim')?.remove();
   tick(); setInterval(tick, 1000);
@@ -140,13 +144,14 @@ function hero() {
   // drifting notes for wide screens
   const slots = [['3%', '15%'], ['5%', '44%'], ['2.5%', '72%'], ['r3%', '13%'], ['r5%', '43%'], ['r2.5%', '71%']];
   const notes = $('#notes');
+  if (getComputedStyle(notes).display === 'none') slots.length = 0;
   notes.innerHTML = slots.map(([x, y], i) => {
     const m = pool[i % pool.length]; if (!m) return '';
     const side = x[0] === 'r' ? `right:${x.slice(1)}` : `left:${x}`;
     return `<button class="note" type="button" style="${side};top:${y}" data-no="${m.no}">${noteHTML(m)}</button>`;
   }).join('');
   let k = slots.length;
-  if (G && pool.length > slots.length) {
+  if (G && slots.length && pool.length > slots.length) {
     $$('.note', notes).forEach((n, i) => G.to(n, { y: G.utils.random(-16, 16), x: G.utils.random(-10, 10), rotation: G.utils.random(-1.6, 1.6), duration: G.utils.random(4, 7), ease: 'sine.inOut', yoyo: true, repeat: -1, delay: i * .3 }));
     setInterval(() => {
       if (document.hidden) return;
@@ -169,6 +174,10 @@ function hero() {
       .from('#notes .note, #strip', { opacity: 0, y: 24, duration: .9, stagger: .12 }, '-=.4');
     G.to('.seventy', { yPercent: 18, opacity: .35, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     G.to('.rays', { rotation: 25, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    if (hasP) {
+      G.fromTo('#portrait img', { scale: 1.16 }, { scale: 1.04, duration: 3.2, ease: 'power2.out' });
+      G.to('#portrait', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    }
   }
 }
 function shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]] } return a }
@@ -364,7 +373,7 @@ function photos() {
 /* ---------- photo viewer ---------- */
 const lb = $('#lb'); let lbList = [], lbI = 0;
 function openLb(id, set) {
-  lbList = set && set.startsWith('ch-') ? S.photos.filter(p => p.chapter === set.slice(3)) : (S.gallery || S.photos);
+  lbList = set && set.startsWith('ch-') ? S.photos.filter(p => p.chapter === set.slice(3)) : set === 'site' ? S.photos.filter(p => !p.hidden) : (S.gallery || S.photos);
   lbI = Math.max(0, lbList.findIndex(p => p.id === id));
   showLb();
   if (!lb.open) { try { lb.showModal() } catch (e) { lb.setAttribute('open', '') } }
@@ -460,6 +469,16 @@ function reveals() {
   if (!G) return;
   $$('.reveal').forEach(el => G.from(el, { y: 34, opacity: 0, duration: .95, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 86%' } }));
   G.from('#streams .stream, #traits .trait', { y: 30, opacity: 0, duration: .8, stagger: .1, ease: 'power3.out', scrollTrigger: { trigger: '#streams', start: 'top 85%' } });
+  /* photos through the page: a slow rise and settle, nothing louder */
+  $$('.sec-ph, .side-ph').forEach(el => {
+    G.from(el, { y: 44, opacity: 0, duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' } });
+    G.fromTo(el.querySelector('img'), { scale: 1.12 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: .6 } });
+  });
+  $$('.il-fig').forEach(el => {
+    const wide = matchMedia('(min-width: 701px)').matches;
+    G.fromTo(el.querySelector('img'), wide ? { yPercent: -4, scale: 1.04 } : { scale: 1.08 }, { yPercent: wide ? 4 : 0, scale: 1, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: .6 } });
+    G.from(el.querySelector('figcaption'), { y: 26, opacity: 0, duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 60%' } });
+  });
 }
 
 /* ---------- wiring ---------- */

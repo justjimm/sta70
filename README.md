@@ -36,3 +36,4 @@ Live links (account jjinfoforjimmy@gmail.com):
 - `#reason-12` opens message 12 directly, for sharing on WhatsApp.
 - After the domain is bought, add a `CNAME` file and set `og:image` in `index.html` to the full address of `assets/og.jpg`.
 - `sta70.com/goodwill-messages` (printed under the programme QR code) and `sta70.com/tributes` open the tributes. Any `/#section` link re-lands on its section once the page content has loaded. `404.html` sends mistyped addresses mentioning tributes or messages to the tributes, and anything else to the home page.
+- Cover photo: `portrait` and `portraitSmall` in `config.js`. Photographs placed through the page (cover, The day card, the two family bands, beside the Tributes, Leave a message and His story headings, and behind the footer) are set in `index.html`; tapping any of them opens the photo viewer. All of them are also in `data/photos.json` and the gallery.

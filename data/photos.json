@@ -250,6 +250,108 @@
   "h": 929
  },
  {
+  "id": "n-agbada-clock",
+  "src": "assets/photos/n-agbada-clock.jpg",
+  "thumb": "assets/photos/n-agbada-clock-s.jpg",
+  "era": "newer",
+  "caption": "In magenta agbada, beside the grandfather clock.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-magenta-fan",
+  "src": "assets/photos/n-magenta-fan.jpg",
+  "thumb": "assets/photos/n-magenta-fan-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "With Mummy, feather fan in hand.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-family-purple",
+  "src": "assets/photos/n-family-purple.jpg",
+  "thumb": "assets/photos/n-family-purple-s.jpg",
+  "era": "newer",
+  "caption": "With the family, all in purple.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-laughing",
+  "src": "assets/photos/n-laughing.jpg",
+  "thumb": "assets/photos/n-laughing-s.jpg",
+  "era": "newer",
+  "caption": "A hearty laugh in his magenta agbada.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-dancing",
+  "src": "assets/photos/n-dancing.jpg",
+  "thumb": "assets/photos/n-dancing-s.jpg",
+  "era": "newer",
+  "caption": "Dancing in his agbada.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-magenta-seated",
+  "src": "assets/photos/n-magenta-seated.jpg",
+  "thumb": "assets/photos/n-magenta-seated-s.jpg",
+  "era": "newer",
+  "caption": "Seated, with Mummy beside him in matching magenta and silver.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-gold-chair",
+  "src": "assets/photos/n-gold-chair.jpg",
+  "thumb": "assets/photos/n-gold-chair-s.jpg",
+  "era": "newer",
+  "caption": "In a cream suit, in the gold armchair.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-hand-in-hand",
+  "src": "assets/photos/n-hand-in-hand.jpg",
+  "thumb": "assets/photos/n-hand-in-hand-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "Hand in hand with Mummy.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-gold-chair-aside",
+  "src": "assets/photos/n-gold-chair-aside.jpg",
+  "thumb": "assets/photos/n-gold-chair-aside-s.jpg",
+  "era": "newer",
+  "chapter": "seventy",
+  "caption": "A quiet moment in the gold armchair.",
+  "w": 1280,
+  "h": 1600
+ },
+ {
+  "id": "n-family-smiles",
+  "src": "assets/photos/n-family-smiles.jpg",
+  "thumb": "assets/photos/n-family-smiles-s.jpg",
+  "era": "newer",
+  "caption": "All smiles with the family.",
+  "w": 1600,
+  "h": 1066
+ },
+ {
+  "id": "n-family-formal",
+  "src": "assets/photos/n-family-formal.jpg",
+  "thumb": "assets/photos/n-family-formal-s.jpg",
+  "era": "newer",
+  "caption": "With the family, in suits and gowns.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
   "id": "n-portrait",
   "src": "assets/photos/n-portrait.jpg",
   "thumb": "assets/photos/n-portrait-s.jpg",

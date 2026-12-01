@@ -34,5 +34,7 @@ window.STA = {
   ],
 
   // Optional portrait for the cover, e.g. "assets/photos/cover.jpg"
-  portrait: "assets/photos/n-blue-seated.jpg"
+  portrait: "assets/photos/n-agbada-clock.jpg",
+  // Smaller copy of the portrait for phones (optional)
+  portraitSmall: "assets/photos/n-agbada-clock-s.jpg"
 };
