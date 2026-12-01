@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STA@70</title>
+<script>
+/* A mistyped address from the printed programme still reaches the site: anything about tributes or messages opens the tributes. */
+var p = location.pathname.toLowerCase();
+location.replace(/tribut|messag|reason|goodwill/.test(p) ? '/#reasons' : '/');
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#2a0e4a;color:#f6eefc;font:17px/1.5 system-ui,sans-serif;text-align:center}a{color:#d9ad4f}</style>
+</head>
+<body>
+<p><a href="/">Go to sta70.com</a></p>
+</body>
+</html>

@@ -35,3 +35,4 @@ Live links (account jjinfoforjimmy@gmail.com):
 - Relationship values: Family, Church, Christ's School, Work, Friends (other words are matched sensibly).
 - `#reason-12` opens message 12 directly, for sharing on WhatsApp.
 - After the domain is bought, add a `CNAME` file and set `og:image` in `index.html` to the full address of `assets/og.jpg`.
+- `sta70.com/tributes` (printed under the programme QR code) opens the tributes. Any `/#section` link re-lands on its section once the page content has loaded. `404.html` sends mistyped addresses mentioning tributes or messages to the tributes, and anything else to the home page.

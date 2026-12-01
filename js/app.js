@@ -488,6 +488,15 @@ load().then(() => {
   traits(); chips(); wall(); form(); chapters(); videos(); photos(); reveals(); startWhisper();
   const h = location.hash.match(/^#reason-(\d+)$/); if (h) openReader(h[1]);
   if (window.ScrollTrigger) setTimeout(() => window.ScrollTrigger.refresh(), 400);
+  /* Links such as /#reasons (the programme QR code) must land on the section even though content above it loads late. */
+  const sec = !h && /^#[a-z][\w-]*$/i.test(location.hash) ? document.getElementById(location.hash.slice(1)) : null;
+  if (sec) {
+    let moved = false; const stop = () => { moved = true };
+    ['wheel', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, stop, { once: true, passive: true }));
+    const land = () => { if (!moved) sec.scrollIntoView({ behavior: 'instant', block: 'start' }) };
+    land(); setTimeout(land, 450); setTimeout(land, 1200);
+    if (document.readyState === 'complete') setTimeout(land, 1800); else addEventListener('load', () => setTimeout(land, 60), { once: true });
+  }
   const go = () => setTimeout(confetti, 900);
   if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
 });
