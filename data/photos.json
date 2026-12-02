@@ -56,8 +56,9 @@
   "era": "older",
   "chapter": "accountant",
   "caption": "At his desk, among the files.",
-  "w": 1409,
-  "h": 1006
+  "w": 1397,
+  "h": 875,
+  "file": "Scan_20261201 (25).png"
  },
  {
   "id": "o-office",
@@ -77,7 +78,8 @@
   "chapter": "accountant",
   "caption": "Sharp in a navy suit, beside the car.",
   "w": 1024,
-  "h": 1472
+  "h": 1472,
+  "file": "Scan_20261201 (18).png"
  },
  {
   "id": "o-suit",
@@ -97,7 +99,8 @@
   "chapter": "home",
   "caption": "In blue and white adire, with a little one in his arms.",
   "w": 1020,
-  "h": 1496
+  "h": 1496,
+  "file": "Scan_20261201 (48).png"
  },
  {
   "id": "o-back",
@@ -127,7 +130,8 @@
   "chapter": "abundant-life",
   "caption": "With a bishop at a church occasion.",
   "w": 958,
-  "h": 1379
+  "h": 1379,
+  "file": "Scan_20261201 (83).png"
  },
  {
   "id": "o-dedication",
@@ -176,8 +180,9 @@
   "era": "older",
   "chapter": "zaria",
   "caption": "A family moment with a new baby.",
-  "w": 1488,
-  "h": 1036
+  "w": 1400,
+  "h": 969,
+  "file": "Scan_20261201 (44).png"
  },
  {
   "id": "o-children",
@@ -207,7 +212,8 @@
   "chapter": "",
   "caption": "In matching aso-oke at a party.",
   "w": 1394,
-  "h": 957
+  "h": 957,
+  "file": "Scan_20261201 (93).png"
  },
  {
   "id": "o-programme",
@@ -248,6 +254,1473 @@
   "caption": "A large gathering, photographed outdoors.",
   "w": 1398,
   "h": 929
+ },
+ {
+  "id": "sc-001",
+  "src": "assets/photos/sc-001.jpg",
+  "thumb": "assets/photos/sc-001-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201.png",
+  "w": 1365,
+  "h": 1028
+ },
+ {
+  "id": "sc-001a",
+  "src": "assets/photos/sc-001a.jpg",
+  "thumb": "assets/photos/sc-001a-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201a.png",
+  "w": 1080,
+  "h": 1400
+ },
+ {
+  "id": "sc-002",
+  "src": "assets/photos/sc-002.jpg",
+  "thumb": "assets/photos/sc-002-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (2).png",
+  "w": 1400,
+  "h": 975
+ },
+ {
+  "id": "sc-003",
+  "src": "assets/photos/sc-003.jpg",
+  "thumb": "assets/photos/sc-003-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (3).png",
+  "w": 1400,
+  "h": 975
+ },
+ {
+  "id": "sc-004",
+  "src": "assets/photos/sc-004.jpg",
+  "thumb": "assets/photos/sc-004-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (4).png",
+  "w": 1400,
+  "h": 1029
+ },
+ {
+  "id": "sc-005",
+  "src": "assets/photos/sc-005.jpg",
+  "thumb": "assets/photos/sc-005-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (5).png",
+  "w": 971,
+  "h": 1400
+ },
+ {
+  "id": "sc-006",
+  "src": "assets/photos/sc-006.jpg",
+  "thumb": "assets/photos/sc-006-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (6).png",
+  "w": 1400,
+  "h": 955
+ },
+ {
+  "id": "sc-007",
+  "src": "assets/photos/sc-007.jpg",
+  "thumb": "assets/photos/sc-007-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (7).png",
+  "w": 1398,
+  "h": 954
+ },
+ {
+  "id": "sc-008",
+  "src": "assets/photos/sc-008.jpg",
+  "thumb": "assets/photos/sc-008-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (8).png",
+  "w": 1400,
+  "h": 891
+ },
+ {
+  "id": "sc-009",
+  "src": "assets/photos/sc-009.jpg",
+  "thumb": "assets/photos/sc-009-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (9).png",
+  "w": 994,
+  "h": 1400
+ },
+ {
+  "id": "sc-010",
+  "src": "assets/photos/sc-010.jpg",
+  "thumb": "assets/photos/sc-010-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (10).png",
+  "w": 1001,
+  "h": 1400
+ },
+ {
+  "id": "sc-011",
+  "src": "assets/photos/sc-011.jpg",
+  "thumb": "assets/photos/sc-011-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (11).png",
+  "w": 1275,
+  "h": 1030
+ },
+ {
+  "id": "sc-012",
+  "src": "assets/photos/sc-012.jpg",
+  "thumb": "assets/photos/sc-012-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (12).png",
+  "w": 1033,
+  "h": 1400
+ },
+ {
+  "id": "sc-013",
+  "src": "assets/photos/sc-013.jpg",
+  "thumb": "assets/photos/sc-013-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (13).png",
+  "w": 987,
+  "h": 1400
+ },
+ {
+  "id": "sc-014",
+  "src": "assets/photos/sc-014.jpg",
+  "thumb": "assets/photos/sc-014-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (14).png",
+  "w": 957,
+  "h": 1400
+ },
+ {
+  "id": "sc-015",
+  "src": "assets/photos/sc-015.jpg",
+  "thumb": "assets/photos/sc-015-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (15).png",
+  "w": 1400,
+  "h": 958
+ },
+ {
+  "id": "sc-016",
+  "src": "assets/photos/sc-016.jpg",
+  "thumb": "assets/photos/sc-016-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (16).png",
+  "w": 948,
+  "h": 1397
+ },
+ {
+  "id": "sc-017",
+  "src": "assets/photos/sc-017.jpg",
+  "thumb": "assets/photos/sc-017-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (17).png",
+  "w": 1400,
+  "h": 997
+ },
+ {
+  "id": "sc-019",
+  "src": "assets/photos/sc-019.jpg",
+  "thumb": "assets/photos/sc-019-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (19).png",
+  "w": 1400,
+  "h": 998
+ },
+ {
+  "id": "sc-020",
+  "src": "assets/photos/sc-020.jpg",
+  "thumb": "assets/photos/sc-020-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (20).png",
+  "w": 1400,
+  "h": 877
+ },
+ {
+  "id": "sc-021",
+  "src": "assets/photos/sc-021.jpg",
+  "thumb": "assets/photos/sc-021-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (21).png",
+  "w": 1400,
+  "h": 959
+ },
+ {
+  "id": "sc-022",
+  "src": "assets/photos/sc-022.jpg",
+  "thumb": "assets/photos/sc-022-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (22).png",
+  "w": 1400,
+  "h": 980
+ },
+ {
+  "id": "sc-023",
+  "src": "assets/photos/sc-023.jpg",
+  "thumb": "assets/photos/sc-023-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (23).png",
+  "w": 956,
+  "h": 1356
+ },
+ {
+  "id": "sc-024",
+  "src": "assets/photos/sc-024.jpg",
+  "thumb": "assets/photos/sc-024-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (24).png",
+  "w": 995,
+  "h": 1400
+ },
+ {
+  "id": "sc-026",
+  "src": "assets/photos/sc-026.jpg",
+  "thumb": "assets/photos/sc-026-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (26).png",
+  "w": 1063,
+  "h": 1400
+ },
+ {
+  "id": "sc-027",
+  "src": "assets/photos/sc-027.jpg",
+  "thumb": "assets/photos/sc-027-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (27).png",
+  "w": 1019,
+  "h": 1400
+ },
+ {
+  "id": "sc-028",
+  "src": "assets/photos/sc-028.jpg",
+  "thumb": "assets/photos/sc-028-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (28).png",
+  "w": 960,
+  "h": 1400
+ },
+ {
+  "id": "sc-029",
+  "src": "assets/photos/sc-029.jpg",
+  "thumb": "assets/photos/sc-029-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (29).png",
+  "w": 1029,
+  "h": 1400
+ },
+ {
+  "id": "sc-030",
+  "src": "assets/photos/sc-030.jpg",
+  "thumb": "assets/photos/sc-030-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (30).png",
+  "w": 940,
+  "h": 1400
+ },
+ {
+  "id": "sc-031",
+  "src": "assets/photos/sc-031.jpg",
+  "thumb": "assets/photos/sc-031-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (31).png",
+  "w": 1400,
+  "h": 981
+ },
+ {
+  "id": "sc-032",
+  "src": "assets/photos/sc-032.jpg",
+  "thumb": "assets/photos/sc-032-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (32).png",
+  "w": 1396,
+  "h": 947
+ },
+ {
+  "id": "sc-033",
+  "src": "assets/photos/sc-033.jpg",
+  "thumb": "assets/photos/sc-033-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (33).png",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "id": "sc-034",
+  "src": "assets/photos/sc-034.jpg",
+  "thumb": "assets/photos/sc-034-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (34).png",
+  "w": 1129,
+  "h": 1400
+ },
+ {
+  "id": "sc-035",
+  "src": "assets/photos/sc-035.jpg",
+  "thumb": "assets/photos/sc-035-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (35).png",
+  "w": 1400,
+  "h": 868
+ },
+ {
+  "id": "sc-036",
+  "src": "assets/photos/sc-036.jpg",
+  "thumb": "assets/photos/sc-036-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (36).png",
+  "w": 1397,
+  "h": 873
+ },
+ {
+  "id": "sc-037",
+  "src": "assets/photos/sc-037.jpg",
+  "thumb": "assets/photos/sc-037-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (37).png",
+  "w": 906,
+  "h": 1400
+ },
+ {
+  "id": "sc-038",
+  "src": "assets/photos/sc-038.jpg",
+  "thumb": "assets/photos/sc-038-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (38).png",
+  "w": 1400,
+  "h": 977
+ },
+ {
+  "id": "sc-039",
+  "src": "assets/photos/sc-039.jpg",
+  "thumb": "assets/photos/sc-039-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (39).png",
+  "w": 1400,
+  "h": 971
+ },
+ {
+  "id": "sc-040",
+  "src": "assets/photos/sc-040.jpg",
+  "thumb": "assets/photos/sc-040-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (40).png",
+  "w": 1377,
+  "h": 1020
+ },
+ {
+  "id": "sc-041",
+  "src": "assets/photos/sc-041.jpg",
+  "thumb": "assets/photos/sc-041-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (41).png",
+  "w": 1400,
+  "h": 947
+ },
+ {
+  "id": "sc-042",
+  "src": "assets/photos/sc-042.jpg",
+  "thumb": "assets/photos/sc-042-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (42).png",
+  "w": 981,
+  "h": 1400
+ },
+ {
+  "id": "sc-043",
+  "src": "assets/photos/sc-043.jpg",
+  "thumb": "assets/photos/sc-043-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (43).png",
+  "w": 1400,
+  "h": 1011
+ },
+ {
+  "id": "sc-045",
+  "src": "assets/photos/sc-045.jpg",
+  "thumb": "assets/photos/sc-045-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (45).png",
+  "w": 951,
+  "h": 1400
+ },
+ {
+  "id": "sc-046",
+  "src": "assets/photos/sc-046.jpg",
+  "thumb": "assets/photos/sc-046-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (46).png",
+  "w": 1118,
+  "h": 1278
+ },
+ {
+  "id": "sc-047",
+  "src": "assets/photos/sc-047.jpg",
+  "thumb": "assets/photos/sc-047-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (47).png",
+  "w": 1290,
+  "h": 1027
+ },
+ {
+  "id": "sc-049",
+  "src": "assets/photos/sc-049.jpg",
+  "thumb": "assets/photos/sc-049-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (49).png",
+  "w": 951,
+  "h": 1400
+ },
+ {
+  "id": "sc-050",
+  "src": "assets/photos/sc-050.jpg",
+  "thumb": "assets/photos/sc-050-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (50).png",
+  "w": 1400,
+  "h": 999
+ },
+ {
+  "id": "sc-051",
+  "src": "assets/photos/sc-051.jpg",
+  "thumb": "assets/photos/sc-051-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (51).png",
+  "w": 1400,
+  "h": 1003
+ },
+ {
+  "id": "sc-052",
+  "src": "assets/photos/sc-052.jpg",
+  "thumb": "assets/photos/sc-052-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (52).png",
+  "w": 1386,
+  "h": 950
+ },
+ {
+  "id": "sc-053",
+  "src": "assets/photos/sc-053.jpg",
+  "thumb": "assets/photos/sc-053-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (53).png",
+  "w": 949,
+  "h": 1397
+ },
+ {
+  "id": "sc-055",
+  "src": "assets/photos/sc-055.jpg",
+  "thumb": "assets/photos/sc-055-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (55).png",
+  "w": 1400,
+  "h": 978
+ },
+ {
+  "id": "sc-056",
+  "src": "assets/photos/sc-056.jpg",
+  "thumb": "assets/photos/sc-056-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (56).png",
+  "w": 1400,
+  "h": 1019
+ },
+ {
+  "id": "sc-057",
+  "src": "assets/photos/sc-057.jpg",
+  "thumb": "assets/photos/sc-057-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (57).png",
+  "w": 1400,
+  "h": 952
+ },
+ {
+  "id": "sc-058",
+  "src": "assets/photos/sc-058.jpg",
+  "thumb": "assets/photos/sc-058-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (58).png",
+  "w": 994,
+  "h": 1400
+ },
+ {
+  "id": "sc-059",
+  "src": "assets/photos/sc-059.jpg",
+  "thumb": "assets/photos/sc-059-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (59).png",
+  "w": 1275,
+  "h": 1025
+ },
+ {
+  "id": "sc-060",
+  "src": "assets/photos/sc-060.jpg",
+  "thumb": "assets/photos/sc-060-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (60).png",
+  "w": 1400,
+  "h": 981
+ },
+ {
+  "id": "sc-061",
+  "src": "assets/photos/sc-061.jpg",
+  "thumb": "assets/photos/sc-061-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (61).png",
+  "w": 1400,
+  "h": 1003
+ },
+ {
+  "id": "sc-063",
+  "src": "assets/photos/sc-063.jpg",
+  "thumb": "assets/photos/sc-063-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (63).png",
+  "w": 1400,
+  "h": 1137
+ },
+ {
+  "id": "sc-064",
+  "src": "assets/photos/sc-064.jpg",
+  "thumb": "assets/photos/sc-064-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (64).png",
+  "w": 1400,
+  "h": 959
+ },
+ {
+  "id": "sc-065",
+  "src": "assets/photos/sc-065.jpg",
+  "thumb": "assets/photos/sc-065-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (65).png",
+  "w": 932,
+  "h": 1400
+ },
+ {
+  "id": "sc-066",
+  "src": "assets/photos/sc-066.jpg",
+  "thumb": "assets/photos/sc-066-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (66).png",
+  "w": 1400,
+  "h": 999
+ },
+ {
+  "id": "sc-068",
+  "src": "assets/photos/sc-068.jpg",
+  "thumb": "assets/photos/sc-068-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (68).png",
+  "w": 899,
+  "h": 1400
+ },
+ {
+  "id": "sc-069",
+  "src": "assets/photos/sc-069.jpg",
+  "thumb": "assets/photos/sc-069-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (69).png",
+  "w": 1400,
+  "h": 994
+ },
+ {
+  "id": "sc-070",
+  "src": "assets/photos/sc-070.jpg",
+  "thumb": "assets/photos/sc-070-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (70).png",
+  "w": 1041,
+  "h": 1400
+ },
+ {
+  "id": "sc-071",
+  "src": "assets/photos/sc-071.jpg",
+  "thumb": "assets/photos/sc-071-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (71).png",
+  "w": 1400,
+  "h": 1018
+ },
+ {
+  "id": "sc-072",
+  "src": "assets/photos/sc-072.jpg",
+  "thumb": "assets/photos/sc-072-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (72).png",
+  "w": 1400,
+  "h": 1004
+ },
+ {
+  "id": "sc-073",
+  "src": "assets/photos/sc-073.jpg",
+  "thumb": "assets/photos/sc-073-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (73).png",
+  "w": 924,
+  "h": 1400
+ },
+ {
+  "id": "sc-074",
+  "src": "assets/photos/sc-074.jpg",
+  "thumb": "assets/photos/sc-074-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (74).png",
+  "w": 1400,
+  "h": 1007
+ },
+ {
+  "id": "sc-075",
+  "src": "assets/photos/sc-075.jpg",
+  "thumb": "assets/photos/sc-075-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (75).png",
+  "w": 951,
+  "h": 1400
+ },
+ {
+  "id": "sc-076",
+  "src": "assets/photos/sc-076.jpg",
+  "thumb": "assets/photos/sc-076-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (76).png",
+  "w": 1400,
+  "h": 1024
+ },
+ {
+  "id": "sc-077",
+  "src": "assets/photos/sc-077.jpg",
+  "thumb": "assets/photos/sc-077-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (77).png",
+  "w": 1400,
+  "h": 994
+ },
+ {
+  "id": "sc-080",
+  "src": "assets/photos/sc-080.jpg",
+  "thumb": "assets/photos/sc-080-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (80).png",
+  "w": 932,
+  "h": 1400
+ },
+ {
+  "id": "sc-081",
+  "src": "assets/photos/sc-081.jpg",
+  "thumb": "assets/photos/sc-081-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (81).png",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "id": "sc-082",
+  "src": "assets/photos/sc-082.jpg",
+  "thumb": "assets/photos/sc-082-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (82).png",
+  "w": 1400,
+  "h": 1001
+ },
+ {
+  "id": "sc-084",
+  "src": "assets/photos/sc-084.jpg",
+  "thumb": "assets/photos/sc-084-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (84).png",
+  "w": 1400,
+  "h": 941
+ },
+ {
+  "id": "sc-085",
+  "src": "assets/photos/sc-085.jpg",
+  "thumb": "assets/photos/sc-085-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (85).png",
+  "w": 1311,
+  "h": 830
+ },
+ {
+  "id": "sc-086",
+  "src": "assets/photos/sc-086.jpg",
+  "thumb": "assets/photos/sc-086-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (86).png",
+  "w": 1400,
+  "h": 1008
+ },
+ {
+  "id": "sc-087",
+  "src": "assets/photos/sc-087.jpg",
+  "thumb": "assets/photos/sc-087-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (87).png",
+  "w": 1400,
+  "h": 999
+ },
+ {
+  "id": "sc-088",
+  "src": "assets/photos/sc-088.jpg",
+  "thumb": "assets/photos/sc-088-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (88).png",
+  "w": 1400,
+  "h": 999
+ },
+ {
+  "id": "sc-089",
+  "src": "assets/photos/sc-089.jpg",
+  "thumb": "assets/photos/sc-089-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (89).png",
+  "w": 1400,
+  "h": 961
+ },
+ {
+  "id": "sc-090",
+  "src": "assets/photos/sc-090.jpg",
+  "thumb": "assets/photos/sc-090-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (90).png",
+  "w": 1400,
+  "h": 1002
+ },
+ {
+  "id": "sc-091",
+  "src": "assets/photos/sc-091.jpg",
+  "thumb": "assets/photos/sc-091-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (91).png",
+  "w": 1387,
+  "h": 919
+ },
+ {
+  "id": "sc-092",
+  "src": "assets/photos/sc-092.jpg",
+  "thumb": "assets/photos/sc-092-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (92).png",
+  "w": 1400,
+  "h": 962
+ },
+ {
+  "id": "sc-094",
+  "src": "assets/photos/sc-094.jpg",
+  "thumb": "assets/photos/sc-094-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (94).png",
+  "w": 1400,
+  "h": 991
+ },
+ {
+  "id": "sc-095",
+  "src": "assets/photos/sc-095.jpg",
+  "thumb": "assets/photos/sc-095-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (95).png",
+  "w": 1400,
+  "h": 1008
+ },
+ {
+  "id": "sc-096",
+  "src": "assets/photos/sc-096.jpg",
+  "thumb": "assets/photos/sc-096-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (96).png",
+  "w": 956,
+  "h": 1400
+ },
+ {
+  "id": "sc-098",
+  "src": "assets/photos/sc-098.jpg",
+  "thumb": "assets/photos/sc-098-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (98).png",
+  "w": 1400,
+  "h": 954
+ },
+ {
+  "id": "sc-099",
+  "src": "assets/photos/sc-099.jpg",
+  "thumb": "assets/photos/sc-099-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (99).png",
+  "w": 1400,
+  "h": 1136
+ },
+ {
+  "id": "sc-100",
+  "src": "assets/photos/sc-100.jpg",
+  "thumb": "assets/photos/sc-100-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (100).png",
+  "w": 1400,
+  "h": 945
+ },
+ {
+  "id": "sc-101",
+  "src": "assets/photos/sc-101.jpg",
+  "thumb": "assets/photos/sc-101-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (101).png",
+  "w": 1400,
+  "h": 949
+ },
+ {
+  "id": "sc-102",
+  "src": "assets/photos/sc-102.jpg",
+  "thumb": "assets/photos/sc-102-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (102).png",
+  "w": 1400,
+  "h": 891
+ },
+ {
+  "id": "sc-103",
+  "src": "assets/photos/sc-103.jpg",
+  "thumb": "assets/photos/sc-103-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (103).png",
+  "w": 1400,
+  "h": 953
+ },
+ {
+  "id": "sc-104",
+  "src": "assets/photos/sc-104.jpg",
+  "thumb": "assets/photos/sc-104-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (104).png",
+  "w": 1400,
+  "h": 948
+ },
+ {
+  "id": "sc-105",
+  "src": "assets/photos/sc-105.jpg",
+  "thumb": "assets/photos/sc-105-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (105).png",
+  "w": 1400,
+  "h": 914
+ },
+ {
+  "id": "sc-106",
+  "src": "assets/photos/sc-106.jpg",
+  "thumb": "assets/photos/sc-106-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (106).png",
+  "w": 960,
+  "h": 1400
+ },
+ {
+  "id": "sc-107",
+  "src": "assets/photos/sc-107.jpg",
+  "thumb": "assets/photos/sc-107-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (107).png",
+  "w": 1400,
+  "h": 959
+ },
+ {
+  "id": "sc-109",
+  "src": "assets/photos/sc-109.jpg",
+  "thumb": "assets/photos/sc-109-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (109).png",
+  "w": 961,
+  "h": 1400
+ },
+ {
+  "id": "sc-110",
+  "src": "assets/photos/sc-110.jpg",
+  "thumb": "assets/photos/sc-110-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (110).png",
+  "w": 1400,
+  "h": 948
+ },
+ {
+  "id": "sc-111",
+  "src": "assets/photos/sc-111.jpg",
+  "thumb": "assets/photos/sc-111-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (111).png",
+  "w": 1400,
+  "h": 952
+ },
+ {
+  "id": "sc-112",
+  "src": "assets/photos/sc-112.jpg",
+  "thumb": "assets/photos/sc-112-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (112).png",
+  "w": 985,
+  "h": 1400
+ },
+ {
+  "id": "sc-113",
+  "src": "assets/photos/sc-113.jpg",
+  "thumb": "assets/photos/sc-113-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (113).png",
+  "w": 956,
+  "h": 1400
+ },
+ {
+  "id": "sc-114",
+  "src": "assets/photos/sc-114.jpg",
+  "thumb": "assets/photos/sc-114-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (114).png",
+  "w": 1400,
+  "h": 955
+ },
+ {
+  "id": "sc-115",
+  "src": "assets/photos/sc-115.jpg",
+  "thumb": "assets/photos/sc-115-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (115).png",
+  "w": 1004,
+  "h": 1400
+ },
+ {
+  "id": "sc-116",
+  "src": "assets/photos/sc-116.jpg",
+  "thumb": "assets/photos/sc-116-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (116).png",
+  "w": 1400,
+  "h": 957
+ },
+ {
+  "id": "sc-117",
+  "src": "assets/photos/sc-117.jpg",
+  "thumb": "assets/photos/sc-117-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (117).png",
+  "w": 1400,
+  "h": 935
+ },
+ {
+  "id": "sc-118",
+  "src": "assets/photos/sc-118.jpg",
+  "thumb": "assets/photos/sc-118-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (118).png",
+  "w": 1400,
+  "h": 936
+ },
+ {
+  "id": "sc-119",
+  "src": "assets/photos/sc-119.jpg",
+  "thumb": "assets/photos/sc-119-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (119).png",
+  "w": 1050,
+  "h": 1400
+ },
+ {
+  "id": "sc-120",
+  "src": "assets/photos/sc-120.jpg",
+  "thumb": "assets/photos/sc-120-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (120).png",
+  "w": 1400,
+  "h": 987
+ },
+ {
+  "id": "sc-121",
+  "src": "assets/photos/sc-121.jpg",
+  "thumb": "assets/photos/sc-121-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (121).png",
+  "w": 1400,
+  "h": 950
+ },
+ {
+  "id": "sc-122",
+  "src": "assets/photos/sc-122.jpg",
+  "thumb": "assets/photos/sc-122-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (122).png",
+  "w": 1033,
+  "h": 1400
+ },
+ {
+  "id": "sc-123",
+  "src": "assets/photos/sc-123.jpg",
+  "thumb": "assets/photos/sc-123-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (123).png",
+  "w": 1400,
+  "h": 966
+ },
+ {
+  "id": "sc-124",
+  "src": "assets/photos/sc-124.jpg",
+  "thumb": "assets/photos/sc-124-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (124).png",
+  "w": 867,
+  "h": 1400
+ },
+ {
+  "id": "sc-125",
+  "src": "assets/photos/sc-125.jpg",
+  "thumb": "assets/photos/sc-125-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (125).png",
+  "w": 998,
+  "h": 1400
+ },
+ {
+  "id": "sc-126",
+  "src": "assets/photos/sc-126.jpg",
+  "thumb": "assets/photos/sc-126-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (126).png",
+  "w": 951,
+  "h": 1400
+ },
+ {
+  "id": "sc-127",
+  "src": "assets/photos/sc-127.jpg",
+  "thumb": "assets/photos/sc-127-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (127).png",
+  "w": 966,
+  "h": 1400
+ },
+ {
+  "id": "sc-128",
+  "src": "assets/photos/sc-128.jpg",
+  "thumb": "assets/photos/sc-128-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (128).png",
+  "w": 1400,
+  "h": 852
+ },
+ {
+  "id": "sc-129",
+  "src": "assets/photos/sc-129.jpg",
+  "thumb": "assets/photos/sc-129-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (129).png",
+  "w": 1400,
+  "h": 928
+ },
+ {
+  "id": "sc-130",
+  "src": "assets/photos/sc-130.jpg",
+  "thumb": "assets/photos/sc-130-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (130).png",
+  "w": 1400,
+  "h": 979
+ },
+ {
+  "id": "sc-131",
+  "src": "assets/photos/sc-131.jpg",
+  "thumb": "assets/photos/sc-131-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (131).png",
+  "w": 960,
+  "h": 1400
+ },
+ {
+  "id": "sc-132",
+  "src": "assets/photos/sc-132.jpg",
+  "thumb": "assets/photos/sc-132-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (132).png",
+  "w": 1400,
+  "h": 954
+ },
+ {
+  "id": "sc-133",
+  "src": "assets/photos/sc-133.jpg",
+  "thumb": "assets/photos/sc-133-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (133).png",
+  "w": 1400,
+  "h": 991
+ },
+ {
+  "id": "sc-134",
+  "src": "assets/photos/sc-134.jpg",
+  "thumb": "assets/photos/sc-134-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (134).png",
+  "w": 1348,
+  "h": 865
+ },
+ {
+  "id": "sc-135",
+  "src": "assets/photos/sc-135.jpg",
+  "thumb": "assets/photos/sc-135-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (135).png",
+  "w": 1400,
+  "h": 1151
+ },
+ {
+  "id": "sc-136",
+  "src": "assets/photos/sc-136.jpg",
+  "thumb": "assets/photos/sc-136-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (136).png",
+  "w": 1031,
+  "h": 1400
+ },
+ {
+  "id": "sc-137",
+  "src": "assets/photos/sc-137.jpg",
+  "thumb": "assets/photos/sc-137-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (137).png",
+  "w": 920,
+  "h": 1400
+ },
+ {
+  "id": "sc-138",
+  "src": "assets/photos/sc-138.jpg",
+  "thumb": "assets/photos/sc-138-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (138).png",
+  "w": 1400,
+  "h": 950
+ },
+ {
+  "id": "sc-139",
+  "src": "assets/photos/sc-139.jpg",
+  "thumb": "assets/photos/sc-139-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (139).png",
+  "w": 997,
+  "h": 1390
+ },
+ {
+  "id": "sc-140",
+  "src": "assets/photos/sc-140.jpg",
+  "thumb": "assets/photos/sc-140-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (140).png",
+  "w": 993,
+  "h": 1400
+ },
+ {
+  "id": "sc-141",
+  "src": "assets/photos/sc-141.jpg",
+  "thumb": "assets/photos/sc-141-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (141).png",
+  "w": 502,
+  "h": 745
+ },
+ {
+  "id": "sc-142",
+  "src": "assets/photos/sc-142.jpg",
+  "thumb": "assets/photos/sc-142-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (142).png",
+  "w": 742,
+  "h": 511
+ },
+ {
+  "id": "sc-143",
+  "src": "assets/photos/sc-143.jpg",
+  "thumb": "assets/photos/sc-143-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (143).png",
+  "w": 1400,
+  "h": 963
+ },
+ {
+  "id": "sc-144",
+  "src": "assets/photos/sc-144.jpg",
+  "thumb": "assets/photos/sc-144-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (144).png",
+  "w": 1400,
+  "h": 1000
+ },
+ {
+  "id": "sc-145",
+  "src": "assets/photos/sc-145.jpg",
+  "thumb": "assets/photos/sc-145-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (145).png",
+  "w": 1400,
+  "h": 1167
+ },
+ {
+  "id": "sc-146",
+  "src": "assets/photos/sc-146.jpg",
+  "thumb": "assets/photos/sc-146-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (146).png",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "id": "sc-148",
+  "src": "assets/photos/sc-148.jpg",
+  "thumb": "assets/photos/sc-148-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (148).png",
+  "w": 1400,
+  "h": 1096
+ },
+ {
+  "id": "sc-150",
+  "src": "assets/photos/sc-150.jpg",
+  "thumb": "assets/photos/sc-150-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (150).png",
+  "w": 1400,
+  "h": 869
+ },
+ {
+  "id": "sc-151",
+  "src": "assets/photos/sc-151.jpg",
+  "thumb": "assets/photos/sc-151-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (151).png",
+  "w": 1321,
+  "h": 894
+ },
+ {
+  "id": "sc-152",
+  "src": "assets/photos/sc-152.jpg",
+  "thumb": "assets/photos/sc-152-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (152).png",
+  "w": 1389,
+  "h": 912
+ },
+ {
+  "id": "sc-153",
+  "src": "assets/photos/sc-153.jpg",
+  "thumb": "assets/photos/sc-153-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (153).png",
+  "w": 1376,
+  "h": 947
+ },
+ {
+  "id": "sc-154",
+  "src": "assets/photos/sc-154.jpg",
+  "thumb": "assets/photos/sc-154-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (154).png",
+  "w": 926,
+  "h": 1400
+ },
+ {
+  "id": "sc-155",
+  "src": "assets/photos/sc-155.jpg",
+  "thumb": "assets/photos/sc-155-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (155).png",
+  "w": 1400,
+  "h": 986
+ },
+ {
+  "id": "sc-156",
+  "src": "assets/photos/sc-156.jpg",
+  "thumb": "assets/photos/sc-156-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (156).png",
+  "w": 1400,
+  "h": 995
+ },
+ {
+  "id": "sc-157",
+  "src": "assets/photos/sc-157.jpg",
+  "thumb": "assets/photos/sc-157-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (157).png",
+  "w": 1400,
+  "h": 1002
+ },
+ {
+  "id": "sc-158",
+  "src": "assets/photos/sc-158.jpg",
+  "thumb": "assets/photos/sc-158-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (158).png",
+  "w": 1400,
+  "h": 911
+ },
+ {
+  "id": "sc-159",
+  "src": "assets/photos/sc-159.jpg",
+  "thumb": "assets/photos/sc-159-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (159).png",
+  "w": 1400,
+  "h": 1134
+ },
+ {
+  "id": "sc-160",
+  "src": "assets/photos/sc-160.jpg",
+  "thumb": "assets/photos/sc-160-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (160).png",
+  "w": 1270,
+  "h": 1020
+ },
+ {
+  "id": "sc-161",
+  "src": "assets/photos/sc-161.jpg",
+  "thumb": "assets/photos/sc-161-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (161).png",
+  "w": 951,
+  "h": 1399
+ },
+ {
+  "id": "sc-162",
+  "src": "assets/photos/sc-162.jpg",
+  "thumb": "assets/photos/sc-162-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (162).png",
+  "w": 953,
+  "h": 1400
+ },
+ {
+  "id": "sc-163",
+  "src": "assets/photos/sc-163.jpg",
+  "thumb": "assets/photos/sc-163-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (163).png",
+  "w": 1400,
+  "h": 990
+ },
+ {
+  "id": "sc-164",
+  "src": "assets/photos/sc-164.jpg",
+  "thumb": "assets/photos/sc-164-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (164).png",
+  "w": 926,
+  "h": 1400
+ },
+ {
+  "id": "sc-165",
+  "src": "assets/photos/sc-165.jpg",
+  "thumb": "assets/photos/sc-165-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (165).png",
+  "w": 1400,
+  "h": 940
+ },
+ {
+  "id": "sc-166",
+  "src": "assets/photos/sc-166.jpg",
+  "thumb": "assets/photos/sc-166-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (166).png",
+  "w": 1400,
+  "h": 955
+ },
+ {
+  "id": "sc-167",
+  "src": "assets/photos/sc-167.jpg",
+  "thumb": "assets/photos/sc-167-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (167).png",
+  "w": 902,
+  "h": 1400
+ },
+ {
+  "id": "sc-168",
+  "src": "assets/photos/sc-168.jpg",
+  "thumb": "assets/photos/sc-168-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (168).png",
+  "w": 1400,
+  "h": 940
+ },
+ {
+  "id": "sc-169",
+  "src": "assets/photos/sc-169.jpg",
+  "thumb": "assets/photos/sc-169-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (169).png",
+  "w": 1400,
+  "h": 959
+ },
+ {
+  "id": "sc-170",
+  "src": "assets/photos/sc-170.jpg",
+  "thumb": "assets/photos/sc-170-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (170).png",
+  "w": 1400,
+  "h": 1155
+ },
+ {
+  "id": "sc-171",
+  "src": "assets/photos/sc-171.jpg",
+  "thumb": "assets/photos/sc-171-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (171).png",
+  "w": 947,
+  "h": 1374
+ },
+ {
+  "id": "sc-172",
+  "src": "assets/photos/sc-172.jpg",
+  "thumb": "assets/photos/sc-172-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (172).png",
+  "w": 968,
+  "h": 1400
+ },
+ {
+  "id": "sc-173",
+  "src": "assets/photos/sc-173.jpg",
+  "thumb": "assets/photos/sc-173-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (173).png",
+  "w": 1400,
+  "h": 951
+ },
+ {
+  "id": "sc-174",
+  "src": "assets/photos/sc-174.jpg",
+  "thumb": "assets/photos/sc-174-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (174).png",
+  "w": 1076,
+  "h": 803
+ },
+ {
+  "id": "sc-175",
+  "src": "assets/photos/sc-175.jpg",
+  "thumb": "assets/photos/sc-175-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (175).png",
+  "w": 1400,
+  "h": 1023
+ },
+ {
+  "id": "sc-176",
+  "src": "assets/photos/sc-176.jpg",
+  "thumb": "assets/photos/sc-176-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (176).png",
+  "w": 1400,
+  "h": 937
+ },
+ {
+  "id": "sc-177",
+  "src": "assets/photos/sc-177.jpg",
+  "thumb": "assets/photos/sc-177-s.jpg",
+  "era": "older",
+  "file": "Scan_20261201 (177).png",
+  "w": 1012,
+  "h": 1374
  },
  {
   "id": "n-agbada-clock",

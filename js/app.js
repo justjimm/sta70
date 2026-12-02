@@ -81,12 +81,12 @@ function ytId(u) {
   const m = u.match(/(?:v=|youtu\.be\/|embed\/|live\/|shorts\/)([\w-]{11})/); return m ? m[1] : '';
 }
 
-const S = { pinned: new Set(), msgs: [], vids: [], photos: [], chapters: [], filter: 'all', q: '', shown: 18, pf: 'all', order: [] };
+const S = { pinned: new Set(), msgs: [], vids: [], photos: [], chapters: [], filter: 'all', q: '', shown: 18, pf: 'all', pshown: 24, order: [] };
 
 async function load() {
-  const [local, chapters, vids, photos, sm, sf, sv, ss] = await Promise.all([
+  const [local, chapters, vids, photos, sm, sf, sv, ss, sp] = await Promise.all([
     getJSON('data/messages.json'), getJSON('data/chapters.json'), getJSON('data/videos.json'), getJSON('data/photos.json'),
-    sheet('Messages'), sheet('Form responses 1'), sheet('Videos'), sheet('Settings')]);
+    sheet('Messages'), sheet('Form responses 1'), sheet('Videos'), sheet('Settings'), sheet('Photos')]);
   const fromSheet = (r, guest) => ({
     name: pick(r, /name/), rel: relKey(pick(r, /know|relation|rel|group/)), text: pick(r, /message|tribute|text/),
     quote: pick(r, /quote|snippet/), title: pick(r, /title/), hidden: !!pick(r, /hide/), guest
@@ -105,6 +105,13 @@ async function load() {
   S.chapters = chapters;
   S.vids = [...vids, ...sv.map(r => ({ youtube: pick(r, /youtube|link|url|video/), name: pick(r, /name|from/), caption: pick(r, /caption|note/), hidden: !!pick(r, /hide/) }))]
     .filter(v => ytId(v.youtube) && !v.hidden);
+  /* captions typed by the family in the Sheet's Photos tab win over data/photos.json; "-" clears one; anything in Hide removes the photo */
+  const byId = new Map(sp.map(r => [r['photo id'] || pick(r, /^id$/), r]).filter(([k]) => k));
+  photos.forEach(p => {
+    const r = byId.get(p.id); if (!r) return;
+    const c = pick(r, /caption/); if (c) p.caption = c === '-' ? '' : c;
+    if (pick(r, /hide/)) p.hidden = true;
+  });
   S.photos = photos;
   for (const r of ss) {
     const k = (pick(r, /key|setting|name/) || '').toLowerCase(), v = pick(r, /value/);
@@ -361,11 +368,14 @@ function videos() {
 function photos() {
   const all = S.photos.filter(p => !p.hidden);
   const has = { older: all.some(p => p.era === 'older'), newer: all.some(p => p.era === 'newer') };
-  $('#pchips').innerHTML = all.length ? ['all', 'older', 'newer'].filter(k => k === 'all' || has[k]).map(k => `<button class="chip" type="button" data-p="${k}" aria-pressed="${S.pf === k}">${{ all: 'All photos', older: 'Earlier years', newer: 'Recent years' }[k]}</button>`).join('') : '';
+  const count = k => k === 'all' ? all.length : all.filter(p => p.era === k).length;
+  $('#pchips').innerHTML = all.length ? ['all', 'older', 'newer'].filter(k => k === 'all' || has[k]).map(k => `<button class="chip" type="button" data-p="${k}" aria-pressed="${S.pf === k}">${{ all: 'All photos', older: 'Earlier years', newer: 'Recent years' }[k]} <span>${count(k)}</span></button>`).join('') : '';
   const list = all.filter(p => S.pf === 'all' || p.era === S.pf);
   $('#photos').className = list.length ? 'photos' : 'ph-grid';
   S.gallery = list;
-  $('#photos').innerHTML = list.length ? list.map(p => `<figure><button class="ph-btn" type="button" data-ph="${esc(p.id)}" data-set="gallery"><img src="${esc(p.thumb || p.src)}" alt="${esc(p.caption || 'Photograph')}" loading="lazy" width="${+p.w || ''}" height="${+p.h || ''}"></button>${p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : ''}</figure>`).join('')
+  const pm = $('#pmore'); pm.hidden = list.length <= S.pshown;
+  pm.textContent = `Show more photos (${list.length - S.pshown} more)`;
+  $('#photos').innerHTML = list.length ? list.slice(0, S.pshown).map(p => `<figure><button class="ph-btn" type="button" data-ph="${esc(p.id)}" data-set="gallery"><img src="${esc(p.thumb || p.src)}" alt="${esc(p.caption || 'Photograph')}" loading="lazy" width="${+p.w || ''}" height="${+p.h || ''}"></button>${p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : ''}</figure>`).join('')
     : Array.from({ length: 6 }, () => '<div class="arch ph">Photo to come</div>').join('');
 }
 
@@ -486,11 +496,12 @@ document.addEventListener('click', e => {
   const ph = e.target.closest('[data-ph]'); if (ph) { openLb(ph.dataset.ph, ph.dataset.set); return }
   const t = e.target.closest('[data-no]'); if (t && !t.closest('#reader')) { openReader(t.dataset.no); return }
   const f = e.target.closest('[data-f]'); if (f) { S.filter = f.dataset.f; S.shown = 18; chips(); wall(); return }
-  const p = e.target.closest('[data-p]'); if (p) { S.pf = p.dataset.p; photos(); return }
+  const p = e.target.closest('[data-p]'); if (p) { S.pf = p.dataset.p; S.pshown = 24; photos(); return }
   const pl = e.target.closest('[data-play]'); if (pl) { playing.add(pl.dataset.play); streams(); return }
   const v = e.target.closest('[data-v]'); if (v) { v.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.v}?autoplay=1&amp;rel=0" title="Video message" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; return }
 });
 $('#more').addEventListener('click', () => { S.shown += 18; wall() });
+$('#pmore').addEventListener('click', () => { S.pshown += 36; photos(); window.ScrollTrigger?.refresh() });
 let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { S.q = e.target.value; S.shown = 18; wall() }, 180) });
 $('#rClose').addEventListener('click', closeReader);
 dlg.addEventListener('close', () => { whisper.pause = false });
