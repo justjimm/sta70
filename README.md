@@ -16,12 +16,13 @@ A static site for GitHub Pages: no server and no paid services.
 
 ## Google Sheet tabs
 
-Create all four tabs, even if empty. The site reads each tab by its ID (`sheetTabs` in `config.js`, the number after `gid=` in the address bar), so tabs can be renamed freely, but a deleted and recreated tab needs its new ID in `config.js`.
+Create all five tabs, even if empty. The site reads each tab by its ID (`sheetTabs` in `config.js`, the number after `gid=` in the address bar), so tabs can be renamed freely, but a deleted and recreated tab needs its new ID in `config.js`.
 
 - **Messages**: Name, Relationship, Message, Quote (optional), Title (optional), Hide
 - **Videos**: Name, YouTube link, Caption, Hide
 - **Settings**: Key, Value. Keys: `thanksgiving youtube`, `reception youtube`, `whatsapp`, `tosin phone`, `opeyemi phone`
 - **Form responses 1**: created by the Form. Add a column `Hide` at the end.
+- **Photos**: No, Photo, File, Photo ID, Caption, Hide. One row per photo; the Photo column shows a thumbnail with `=IMAGE()`. Rows are matched by Photo ID, so new photos are added as new rows at the bottom.
 
 Type anything in a row's Hide column to take it off the site. Share the Sheet as "Anyone with the link can view".
 
