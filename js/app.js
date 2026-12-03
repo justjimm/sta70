@@ -93,6 +93,8 @@ async function load() {
   });
   let all = [...local.map(m => ({ ...m })), ...sm.map(r => fromSheet(r, false)), ...sf.map(r => fromSheet(r, true))]
     .filter(m => m.name && m.text && !m.hidden);
+  const tkey = m => m.text.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 80), seenT = new Set();
+  all = all.filter(m => { const k = tkey(m); if (seenT.has(k)) return false; seenT.add(k); return true });
   const seen = new Set(all.map(sig));
   const mine = store.get('sta70-mine', []).filter(m => !seen.has(sig(m)));
   store.set('sta70-mine', mine);
