@@ -374,3 +374,10 @@ dialog::backdrop{background:rgba(20,6,36,.72);-webkit-backdrop-filter:blur(4px);
 .foot-bg{position:absolute;inset:0;z-index:-1}
 .foot-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;display:block;opacity:.3;filter:saturate(.7)}
 .foot-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--plum3) 0%,rgba(27,7,49,.6) 38%,rgba(27,7,49,.72) 70%,var(--plum3) 100%)}
+
+/* programme card in The day */
+.prog{margin-top:28px;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.prog h3{margin:0 0 6px}
+.prog p{margin:0 0 16px}
+.prog-btns{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:520px){.prog-btns{flex-direction:column}.prog-btns .btn{width:100%}}
