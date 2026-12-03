@@ -24,7 +24,7 @@ window.STA = {
       thumb: "assets/stream-thanksgiving-2.jpg" },
     { key: "reception", title: "Reception", place: "Ronnie Dee Event Center",
       start: "2026-12-03T12:00:00+01:00", end: "2026-12-03T15:00:00+01:00", youtube: "https://www.youtube.com/live/vZTciVC29xA",
-      thumb: "assets/stream-reception.jpg" }
+      thumb: "assets/stream-reception-2.jpg" }
   ],
 
   // RSVP contacts from the invitation, international format. Each shows a call link and a WhatsApp link.
