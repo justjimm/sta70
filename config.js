@@ -20,7 +20,7 @@ window.STA = {
   // Times are Lagos time (+01:00).
   streams: [
     { key: "thanksgiving", title: "Thanksgiving service", place: "Abundant Life Gospel Church",
-      start: "2026-12-03T10:00:00+01:00", end: "2026-12-03T12:00:00+01:00", youtube: "",
+      start: "2026-12-03T10:00:00+01:00", end: "2026-12-03T12:00:00+01:00", youtube: "https://www.youtube.com/live/c0gqnZsKglk",
       thumb: "assets/stream-thanksgiving-2.jpg" },
     { key: "reception", title: "Reception", place: "Ronnie Dee Event Center",
       start: "2026-12-03T12:00:00+01:00", end: "2026-12-03T15:00:00+01:00", youtube: "",
