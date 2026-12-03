@@ -21,7 +21,7 @@ window.STA = {
   streams: [
     { key: "thanksgiving", title: "Thanksgiving service", place: "Abundant Life Gospel Church",
       start: "2026-12-03T10:00:00+01:00", end: "2026-12-03T12:00:00+01:00", youtube: "",
-      thumb: "assets/stream-thanksgiving.jpg" },
+      thumb: "assets/stream-thanksgiving-2.jpg" },
     { key: "reception", title: "Reception", place: "Ronnie Dee Event Center",
       start: "2026-12-03T12:00:00+01:00", end: "2026-12-03T15:00:00+01:00", youtube: "",
       thumb: "assets/stream-reception.jpg" }
